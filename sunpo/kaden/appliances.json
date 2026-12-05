@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "items": [
   {
    "id": "fridge:PRC-B051D",
@@ -21,7 +21,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/irisplaza/7155745f.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kadenrand/cabinet/sinkitouroku/sinkitouroku2/7088061_.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 2280,
    "doors": 1,
    "capacity_l": 46.0,
@@ -47,7 +47,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insdenki-y/572638.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/eigyo/12625356/imgrc0132812143.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 1657,
    "doors": 2,
    "capacity_l": 170.0,
@@ -73,7 +73,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/ichibankanshop/sr-r4802.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/sunruck-direct/cabinet/item77/sr-r4805-01.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 1301,
    "doors": 1,
    "capacity_l": 48.0,
@@ -98,7 +98,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q660o.d4l21526.g00q660o.d4l22bd6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fichibankanshop%2Fsr-rf48w%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fichibankanshop%2Fi%2F10201289%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/ichibankanshop/cabinet/item79/sr-r4805-01.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 1196,
    "doors": 1,
    "capacity_l": 48.0,
@@ -123,34 +123,34 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00prkeo.d4l218b9.g00prkeo.d4l2265e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenetroom%2F7096214%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fenetroom%2Fi%2F10153507%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/tenposupport03/imgrc0119399349.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 1155,
    "doors": 2,
    "capacity_l": 87.0,
    "size_class": "small"
   },
   {
-   "id": "fridge:HR-D16F",
+   "id": "fridge:HR-D16FB",
    "kind": "fridge",
-   "model": "HR-D16F",
+   "model": "HR-D16FB",
    "maker": "ハイセンス",
-   "name": "ハイセンス 冷蔵庫 HR-D16F",
+   "name": "ハイセンス 冷蔵庫 HR-D16FB",
    "w": 48.1,
    "d": 58.6,
    "h": 127.7,
-   "evidence": "来るフレッシュケース・寸法:幅481×奥行586×高さ1277mm",
+   "evidence": "R-D16FB 本体サイズ 幅48.1×奥行58.6×高さ127.7cm",
    "confidence": "高",
-   "listings": 4,
-   "agree": 4,
-   "price": 34800,
-   "price_max": 47300,
+   "listings": 3,
+   "agree": 3,
+   "price": 34700,
+   "price_max": 34800,
    "links": {
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00pui9o.d4l213e2.g00pui9o.d4l22002/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2F51960%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10032134%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-    "yahoo": "https://store.shopping.yahoo.co.jp/e-kurashi/51960.html"
+    "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4580341985564-21-18844.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/020/main-xu337_a.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 680,
+   "checked_at": "2026-12-06",
+   "reviews": 677,
    "doors": 2,
    "capacity_l": 162.0,
    "size_class": "small"
@@ -175,8 +175,8 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/recommendo/eu-4589668450069.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/rcmdin/cabinet/eu01/eu-4589668450069.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 664,
+   "checked_at": "2026-12-06",
+   "reviews": 665,
    "doors": 1,
    "capacity_l": 47.0,
    "size_class": "small"
@@ -200,8 +200,8 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00tsh6o.d4l21fcd.g00tsh6o.d4l22811/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsportsmonster%2Frefrigerator01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsportsmonster%2Fi%2F10001279%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/sportsmonster/cabinet/furniture/refrigerator01_0_1r.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 656,
+   "checked_at": "2026-12-06",
+   "reviews": 657,
    "doors": 2,
    "capacity_l": 60.0,
    "size_class": "small"
@@ -226,7 +226,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/recommendo/eu-4589668450113.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/rcmdin/cabinet/eu01/eu-4589668450113.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 614,
    "doors": 2,
    "capacity_l": 90.0,
@@ -252,7 +252,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/petkan/m7166775.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/unidy/cabinet/09625090/b_7166775.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 548,
    "doors": 2,
    "capacity_l": 81.0,
@@ -278,7 +278,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/e-kurashi/op-93784.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/020/main-93784_a.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 391,
    "doors": 2,
    "capacity_l": 175.0,
@@ -303,7 +303,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00sk3qo.d4l21405.g00sk3qo.d4l22bd1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fh2brothers%2Frefrigerator04%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fh2brothers%2Fi%2F10002112%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/h2brothers/cabinet/refrigerator04_0_8.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 380,
    "doors": 1,
    "capacity_l": 50.0,
@@ -329,7 +329,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insdenki-y/p517563.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kadenrand/cabinet/jishahin46/7049124.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 346,
    "doors": 2,
    "capacity_l": 90.0,
@@ -355,7 +355,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/sake-premoa/4571495432240.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/1253/0-4571495432240.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 301,
    "doors": 2,
    "capacity_l": 85.0,
@@ -381,7 +381,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/aprice/4571495431045.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/mailmaga/08814302/4571495431045_2.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 277,
    "doors": 2,
    "capacity_l": 87.0,
@@ -407,7 +407,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/e-kurashi/75462.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/012/main-75462.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 276,
    "doors": 2,
    "capacity_l": 106.0,
@@ -433,7 +433,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insdenki-y/p517344.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/11375185/11760512/517344enet.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 244,
    "doors": 2,
    "capacity_l": 274.0,
@@ -458,7 +458,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insdenki-y/572488.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/insdenki-y_572488",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 228,
    "doors": null,
    "capacity_l": 45.0,
@@ -483,7 +483,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qn68o.d4l218aa.g00qn68o.d4l2288d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4571495432660%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-price%2Fi%2F10994417%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/design/21/0-4571495432660.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 203,
    "doors": 2,
    "capacity_l": 117.0,
@@ -509,7 +509,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/rcmdin/eu-4589668450120.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/rcmdse/cabinet/eu01/imgrc0068934678.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 193,
    "doors": 2,
    "capacity_l": 50.0,
@@ -535,7 +535,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/sake-premoa/4571495432394.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/mailmaga/08814302/4571495432400.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 165,
    "doors": 2,
    "capacity_l": 112.0,
@@ -561,7 +561,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/petkan/m7160369.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/11375185/11760512/7160369.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 127,
    "doors": 2,
    "capacity_l": 130.0,
@@ -587,7 +587,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/irisplaza/7617566f.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kadenrand/cabinet/11075038/tenposupport03/imgrc0093877497.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 119,
    "doors": 3,
    "capacity_l": 235.0,
@@ -613,7 +613,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/e-kurashi/r8d89.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/020/main-r8d89_a.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 116,
    "doors": 2,
    "capacity_l": 87.0,
@@ -639,7 +639,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/e-kurashi/96578.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamazenkaden/cabinet/main-img/020/main-t1r69.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 111,
    "doors": 2,
    "capacity_l": 140.0,
@@ -664,7 +664,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00twl4o.d4l21869.g00twl4o.d4l226c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjimo%2Fskfgu40jp-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjimo%2Fi%2F10000277%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/jimo/cabinet/14348374/imgrc0122179464.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 104,
    "doors": 1,
    "capacity_l": 48.0,
@@ -690,7 +690,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/aprice/4571495433841.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/563/0-4571495432417.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 98,
    "doors": 6,
    "capacity_l": 430.0,
@@ -715,7 +715,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qn68o.d4l218aa.g00qn68o.d4l2288d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4571495433162%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-price%2Fi%2F11052164%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/mailmaga/08814302/12654252/4571495433162.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 87,
    "doors": 2,
    "capacity_l": 121.0,
@@ -740,7 +740,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00twl4o.d4l21869.g00twl4o.d4l226c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjimo%2Fskgu165jp-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjimo%2Fi%2F10000235%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/jimo/cabinet/14348374/imgrc0122179328.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 81,
    "doors": null,
    "capacity_l": 165.0,
@@ -765,7 +765,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insdenki-y/573000.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/insdenki-y_573000",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 73,
    "doors": 2,
    "capacity_l": 118.0,
@@ -784,14 +784,14 @@
    "confidence": "中",
    "listings": 9,
    "agree": 1,
-   "price": 189800,
+   "price": 184800,
    "price_max": 228000,
    "links": {
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qn68o.d4l218aa.g00qn68o.d4l2288d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4549873185750%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-price%2Fi%2F11224962%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
     "yahoo": "https://store.shopping.yahoo.co.jp/aprice/4549873185750.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/840/4549873185750.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 67,
    "install": {
     "w": 69.5,
@@ -821,7 +821,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00twl4o.d4l21869.g00twl4o.d4l226c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjimo%2Fskfgu95sjp%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjimo%2Fi%2F10000266%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/jimo/cabinet/14348374/imgrc0122179360.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 66,
    "doors": 1,
    "capacity_l": 95.0,
@@ -847,7 +847,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/aprice/4974019123387.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/gbft-ltd/cabinet/image29/bx-vn56-9szz_1.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 65,
    "install": {
     "w": 52.0,
@@ -878,41 +878,10 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/aprice/4571495432790.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/611/0-4571495434244.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 60,
    "doors": 2,
    "capacity_l": 253.0,
-   "size_class": "small"
-  },
-  {
-   "id": "fridge:NR-A50D",
-   "kind": "fridge",
-   "model": "NR-A50D",
-   "maker": "パナソニック",
-   "name": "パナソニック 冷蔵庫 NR-A50D",
-   "w": 46.0,
-   "d": 49.6,
-   "h": 48.8,
-   "evidence": "の目安自動製氷:無外形寸法:幅460×奥行496×高さ488mm",
-   "confidence": "高",
-   "listings": 11,
-   "agree": 2,
-   "price": 26880,
-   "price_max": 31631,
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00pukwo.d4l2193f.g00pukwo.d4l220b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4549980421512-21-372-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F12822208%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-    "yahoo": "https://store.shopping.yahoo.co.jp/yamada-denki/3100630016.html"
-   },
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/1439/4549980421512.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 58,
-   "install": {
-    "w": 48.0,
-    "d": 59.6,
-    "h": 58.8
-   },
-   "doors": 1,
-   "capacity_l": 45.0,
    "size_class": "small"
   },
   {
@@ -935,7 +904,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/yamada-denki/3100765015.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/1527/4549980421536.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 57,
    "install": {
     "w": 50.0,
@@ -944,6 +913,37 @@
    },
    "doors": 1,
    "capacity_l": 75.0,
+   "size_class": "small"
+  },
+  {
+   "id": "fridge:NR-A50D",
+   "kind": "fridge",
+   "model": "NR-A50D",
+   "maker": "パナソニック",
+   "name": "パナソニック 冷蔵庫 NR-A50D",
+   "w": 46.0,
+   "d": 49.6,
+   "h": 48.8,
+   "evidence": "の目安自動製氷:無外形寸法:幅460×奥行496×高さ488mm",
+   "confidence": "高",
+   "listings": 10,
+   "agree": 2,
+   "price": 26880,
+   "price_max": 30125,
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00pukwo.d4l2193f.g00pukwo.d4l220b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4549980421512-21-372-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F12822208%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+    "yahoo": "https://store.shopping.yahoo.co.jp/yamada-denki/3100630016.html"
+   },
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/1439/4549980421512.jpg?_ex=300x300",
+   "checked_at": "2026-12-06",
+   "reviews": 57,
+   "install": {
+    "w": 48.0,
+    "d": 59.6,
+    "h": 58.8
+   },
+   "doors": 1,
+   "capacity_l": 45.0,
    "size_class": "small"
   },
   {
@@ -966,7 +966,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/aprice/4571495436330.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/912/0-4571495436323.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 55,
    "doors": 2,
    "capacity_l": 254.0,
@@ -991,7 +991,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00twl4o.d4l21869.g00twl4o.d4l226c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjimo%2Fskfgu65sjp-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjimo%2Fi%2F10000253%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/jimo/cabinet/14348374/imgrc0122179340.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 53,
    "doors": 1,
    "capacity_l": 65.0,
@@ -1016,7 +1016,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00twu2o.d4l21fbc.g00twu2o.d4l22b19/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomfee-kitchen%2Frct90bl%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomfee-kitchen%2Fi%2F10000217%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/comfee-kitchen/cabinet/12397585/12397586/1.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 52,
    "doors": 2,
    "capacity_l": 132.0,
@@ -1041,7 +1041,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00prkeo.d4l218b9.g00prkeo.d4l2265e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenetroom%2F573648%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fenetroom%2Fi%2F10171540%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/jishahin36/574579_00.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 51,
    "doors": 2,
    "capacity_l": 162.0,
@@ -1066,7 +1066,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/recommendo/eu-4589668450120.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/recommendo_eu-4589668450120",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 49,
    "doors": 2,
    "capacity_l": 50.0,
@@ -1091,7 +1091,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insair-y/p517344.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/insair-y_p517344",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 49,
    "doors": null,
    "capacity_l": 274.0,
@@ -1117,7 +1117,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/aprice/4571495433858.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/premoa/cabinet/design/18/0-4571495434077.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 47,
    "doors": 6,
    "capacity_l": 415.0,
@@ -1142,7 +1142,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/e-kurashi/75452.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/e-kurashi_75452",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 45,
    "doors": 1,
    "capacity_l": 46.0,
@@ -1159,16 +1159,16 @@
    "h": 183.3,
    "evidence": "製氷:有* 外形寸法(約):幅650×奥行651×高さ1833mm",
    "confidence": "高",
-   "listings": 10,
-   "agree": 2,
-   "price": 169800,
+   "listings": 11,
+   "agree": 3,
+   "price": 162800,
    "price_max": 208000,
    "links": {
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qn68o.d4l218aa.g00qn68o.d4l2288d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4549873185798%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-price%2Fi%2F11188394%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-    "yahoo": "https://store.shopping.yahoo.co.jp/aprice/4549873185781.html"
+    "yahoo": "https://store.shopping.yahoo.co.jp/emedama/4549873185798.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/751/4549873185798.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 43,
    "install": {
     "w": 66.0,
@@ -1199,10 +1199,36 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insair-y/p539828.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/insair/cabinet/06008711/08148320/539828.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 38,
    "doors": 2,
    "capacity_l": 299.0,
+   "size_class": "small"
+  },
+  {
+   "id": "fridge:h2brothers:10002029",
+   "kind": "fridge",
+   "model": "",
+   "maker": "",
+   "name": "冷蔵庫 一人暮らし 小型 ミニ冷蔵庫 3ドア ソフト冷凍室",
+   "w": 40.5,
+   "d": 43.5,
+   "h": 108.0,
+   "evidence": "。 【製品詳細】 ・サイズ:横幅約40.5cm×奥行約43.5cm×高さ約108cm",
+   "confidence": "高",
+   "listings": 4,
+   "agree": 4,
+   "price": 22380,
+   "price_max": 23980,
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00sk3qo.d4l21405.g00sk3qo.d4l22bd1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fh2brothers%2Frefrigerator02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fh2brothers%2Fi%2F10002029%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+    "yahoo": "https://store.shopping.yahoo.co.jp/notify/refrigerator02.html"
+   },
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/h2brothers/cabinet/furniture/refrigerator02_0_1.jpg?_ex=300x300",
+   "checked_at": "2026-12-06",
+   "reviews": 36,
+   "doors": 3,
+   "capacity_l": 75.0,
    "size_class": "small"
   },
   {
@@ -1219,13 +1245,13 @@
    "listings": 6,
    "agree": 2,
    "price": 61446,
-   "price_max": 61630,
+   "price_max": 61790,
    "links": {
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00pukwo.d4l2193f.g00pukwo.d4l220b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4549980878996-21-373-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14443567%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
     "yahoo": "https://store.shopping.yahoo.co.jp/best-denki/3104914013.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/0471/4549980878996.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 34,
    "install": {
     "w": 59.5,
@@ -1256,7 +1282,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insdenki-y/p574750.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/jishahin50/imgrc0096143925.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 33,
    "doors": 6,
    "capacity_l": 418.0,
@@ -1281,7 +1307,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joylight/7166412.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/joylight_7166412",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 29,
    "doors": 2,
    "capacity_l": 81.0,
@@ -1306,7 +1332,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/e-kurashi/25876.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/e-kurashi_25876",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 27,
    "doors": 1,
    "capacity_l": 92.0,
@@ -1331,10 +1357,36 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insdenki-y/p103253.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/insdenki-y_p103253",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 25,
    "doors": 6,
    "capacity_l": 320.0,
+   "size_class": "large"
+  },
+  {
+   "id": "fridge:AQR-S36AL",
+   "kind": "fridge",
+   "model": "AQR-S36AL",
+   "maker": "アクア",
+   "name": "アクア 冷蔵庫 AQR-S36AL",
+   "w": 60.0,
+   "d": 68.5,
+   "h": 177.5,
+   "evidence": "ネモデル。 【仕様】サイズ:幅600×奥行685×高さ1775mm",
+   "confidence": "高",
+   "listings": 8,
+   "agree": 2,
+   "price": 88400,
+   "price_max": 99818,
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.d4l2173e.g00r7ldo.d4l22f72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4582678514646%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15299264%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+    "yahoo": "https://store.shopping.yahoo.co.jp/yamada-denki/3105712014.html"
+   },
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/14846/00000014592716_a01.jpg?_ex=300x300",
+   "checked_at": "2026-12-06",
+   "reviews": 23,
+   "doors": 4,
+   "capacity_l": 362.0,
    "size_class": "large"
   },
   {
@@ -1350,14 +1402,14 @@
    "confidence": "中",
    "listings": 5,
    "agree": 1,
-   "price": 69800,
+   "price": 69102,
    "price_max": 69800,
    "links": {
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.d4l2173e.g00r7ldo.d4l22f72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4571526732721%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14937541%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4571526732714-21-373.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/10949/00000013427678_a01.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 22,
    "doors": 3,
    "capacity_l": 286.0,
@@ -1374,17 +1426,17 @@
    "h": 137.5,
    "evidence": "自動製氷:-外形寸法(約):幅530×奥行601×高さ1375mm",
    "confidence": "高",
-   "listings": 7,
-   "agree": 4,
-   "price": 44889,
-   "price_max": 65116,
+   "listings": 5,
+   "agree": 2,
+   "price": 46305,
+   "price_max": 59800,
    "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00u78wo.d4l211f5.g00u78wo.d4l22a79/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-wellness%2F3105703012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-wellness%2Fi%2F10194210%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-    "yahoo": "https://store.shopping.yahoo.co.jp/y-kojima/4582678515131.html"
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00pukwo.d4l2193f.g00pukwo.d4l220b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4582678514950-21-373-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14682098%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+    "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4582678514943-21-373.html"
    },
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-wellness/cabinet/a07000325/3105703012.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 22,
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/0028/4582678514950.jpg?_ex=300x300",
+   "checked_at": "2026-12-06",
+   "reviews": 20,
    "install": {
     "w": 57.0,
     "d": 60.1,
@@ -1392,57 +1444,6 @@
    },
    "doors": 2,
    "capacity_l": 201.0,
-   "size_class": "small"
-  },
-  {
-   "id": "fridge:AQR-S36AL",
-   "kind": "fridge",
-   "model": "AQR-S36AL",
-   "maker": "アクア",
-   "name": "アクア 冷蔵庫 AQR-S36AL",
-   "w": 60.0,
-   "d": 68.5,
-   "h": 177.5,
-   "evidence": "ネモデル。 【仕様】サイズ:幅600×奥行685×高さ1775mm",
-   "confidence": "高",
-   "listings": 7,
-   "agree": 2,
-   "price": 89300,
-   "price_max": 99818,
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.d4l21eac.g00t3jpo.d4l22a68/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F3105712038%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10673743%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-    "yahoo": "https://store.shopping.yahoo.co.jp/yamada-denki/3105712014.html"
-   },
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000492/3105712038.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 22,
-   "doors": 4,
-   "capacity_l": 362.0,
-   "size_class": "large"
-  },
-  {
-   "id": "fridge:HR-G16AM",
-   "kind": "fridge",
-   "model": "HR-G16AM",
-   "maker": "ハイセンス",
-   "name": "ハイセンス 冷蔵庫 HR-G16AM",
-   "w": 48.1,
-   "d": 58.3,
-   "h": 127.9,
-   "evidence": "ラーブラック  本体サイズ 幅48.1×奥行58.3×高さ127.9cm",
-   "confidence": "中",
-   "listings": 1,
-   "agree": 1,
-   "price": 39800,
-   "price_max": 39800,
-   "links": {
-    "yahoo": "https://store.shopping.yahoo.co.jp/e-kurashi/r9t67.html"
-   },
-   "img": "https://item-shopping.c.yimg.jp/i/g/e-kurashi_r9t67",
-   "checked_at": "2026-12-05",
-   "reviews": 20,
-   "doors": 2,
-   "capacity_l": 162.0,
    "size_class": "small"
   },
   {
@@ -1465,7 +1466,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4573637003349-21-45217.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/denkichiweb/cabinet/12203101/4573637003349_1.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 19,
    "install": {
     "w": 61.0,
@@ -1475,6 +1476,36 @@
    "doors": 3,
    "capacity_l": 330.0,
    "size_class": "large"
+  },
+  {
+   "id": "fridge:NR-B16C3",
+   "kind": "fridge",
+   "model": "NR-B16C3",
+   "maker": "パナソニック",
+   "name": "パナソニック 冷蔵庫 NR-B16C3",
+   "w": 49.7,
+   "d": 59.5,
+   "h": 122.0,
+   "evidence": "け込む。 【仕様】本体寸法:幅497mm×奥行595mm×高さ1220mm",
+   "confidence": "高",
+   "listings": 3,
+   "agree": 3,
+   "price": 49800,
+   "price_max": 52800,
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00pukwo.d4l2193f.g00pukwo.d4l220b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4550719035153-21-18844-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14643071%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
+   },
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/0002/4550719035153.jpg?_ex=300x300",
+   "checked_at": "2026-12-06",
+   "reviews": 19,
+   "install": {
+    "w": 53.7,
+    "d": 64.5,
+    "h": 152.0
+   },
+   "doors": 2,
+   "capacity_l": 156.0,
+   "size_class": "small"
   },
   {
    "id": "fridge:SJ-PD28R",
@@ -1490,13 +1521,13 @@
    "listings": 6,
    "agree": 1,
    "price": 78909,
-   "price_max": 80960,
+   "price_max": 80150,
    "links": {
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00pukwo.d4l2193f.g00pukwo.d4l220b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4550556181662-21-373-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14667855%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
     "yahoo": "https://store.shopping.yahoo.co.jp/yamada-denki/3105763023.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/0020/4550556181662.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 19,
    "install": {
     "w": 57.0,
@@ -1527,7 +1558,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4550719035092-21-18844.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000476/3105667017.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 18,
    "install": {
     "w": 53.7,
@@ -1536,31 +1567,6 @@
    },
    "doors": 2,
    "capacity_l": 180.0,
-   "size_class": "small"
-  },
-  {
-   "id": "fridge:h2brothers:10002029",
-   "kind": "fridge",
-   "model": "",
-   "maker": "",
-   "name": "冷蔵庫 一人暮らし 小型 ミニ冷蔵庫 3ドア ソフト冷凍室",
-   "w": 40.5,
-   "d": 43.5,
-   "h": 108.0,
-   "evidence": "。 【製品詳細】 ・サイズ:横幅約40.5cm×奥行約43.5cm×高さ約108cm",
-   "confidence": "高",
-   "listings": 3,
-   "agree": 3,
-   "price": 23980,
-   "price_max": 23980,
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00sk3qo.d4l21405.g00sk3qo.d4l22bd1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fh2brothers%2Frefrigerator02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fh2brothers%2Fi%2F10002029%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
-   },
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/h2brothers/cabinet/furniture/refrigerator02_0_1.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 16,
-   "doors": 3,
-   "capacity_l": 75.0,
    "size_class": "small"
   },
   {
@@ -1574,17 +1580,17 @@
    "h": 118.4,
    "evidence": "ります。 【仕様】外形寸法:幅500×奥行568×高さ1184mm",
    "confidence": "高",
-   "listings": 5,
+   "listings": 6,
    "agree": 3,
    "price": 34980,
-   "price_max": 34980,
+   "price_max": 38333,
    "links": {
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.d4l21eac.g00t3jpo.d4l22a68/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F3105701018%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10673666%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4582678514929-21-18844.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000492/3105701018.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 16,
+   "checked_at": "2026-12-06",
+   "reviews": 17,
    "install": {
     "w": 54.0,
     "d": 56.8,
@@ -1593,6 +1599,37 @@
    "doors": 2,
    "capacity_l": 139.0,
    "size_class": "small"
+  },
+  {
+   "id": "fridge:GR-Y36SC",
+   "kind": "fridge",
+   "model": "GR-Y36SC",
+   "maker": "東芝",
+   "name": "東芝 冷蔵庫 GR-Y36SC",
+   "w": 60.0,
+   "d": 66.5,
+   "h": 175.7,
+   "evidence": "自動製氷:有外形寸法(約):幅600×奥行665×高さ1757mm",
+   "confidence": "中",
+   "listings": 5,
+   "agree": 1,
+   "price": 86000,
+   "price_max": 92836,
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.d4l21b3b.g00r8mvo.d4l220e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4904530136832%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11669152%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+    "yahoo": "https://store.shopping.yahoo.co.jp/y-kojima/4904530136849.html"
+   },
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/r-kojima/cabinet/n0000001628/4904530136832_1.jpg?_ex=300x300",
+   "checked_at": "2026-12-06",
+   "reviews": 14,
+   "install": {
+    "w": 61.0,
+    "d": 68.1,
+    "h": 180.7
+   },
+   "doors": 3,
+   "capacity_l": 356.0,
+   "size_class": "large"
   },
   {
    "id": "fridge:AQR-16A",
@@ -1607,14 +1644,14 @@
    "confidence": "高",
    "listings": 6,
    "agree": 3,
-   "price": 57800,
-   "price_max": 62938,
+   "price": 52020,
+   "price_max": 57800,
    "links": {
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.d4l21eac.g00t3jpo.d4l22a68/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F3105669028%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10670550%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4582678514127-21-18844.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000483/3105669028.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 13,
    "install": {
     "w": 50.0,
@@ -1645,7 +1682,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/aprice/4549980780862.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/694/4549980780862.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 12,
    "doors": 6,
    "capacity_l": 501.0,
@@ -1664,14 +1701,14 @@
    "confidence": "高",
    "listings": 4,
    "agree": 2,
-   "price": 59671,
+   "price": 49800,
    "price_max": 59671,
    "links": {
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00pukwo.d4l2193f.g00pukwo.d4l220b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4582678514936-21-18844-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14677750%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4582678514936-21-18844.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/0025/4582678514936.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 12,
    "install": {
     "w": 57.0,
@@ -1680,36 +1717,6 @@
    },
    "doors": 2,
    "capacity_l": 170.0,
-   "size_class": "small"
-  },
-  {
-   "id": "fridge:NR-B16C3",
-   "kind": "fridge",
-   "model": "NR-B16C3",
-   "maker": "パナソニック",
-   "name": "パナソニック 冷蔵庫 NR-B16C3",
-   "w": 49.7,
-   "d": 59.5,
-   "h": 122.0,
-   "evidence": "自動製氷:無外形寸法(約):幅497×奥行595×高さ1220mm",
-   "confidence": "高",
-   "listings": 2,
-   "agree": 2,
-   "price": 49800,
-   "price_max": 49800,
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00pukwo.d4l2193f.g00pukwo.d4l220b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4550719035153-21-18844-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14643071%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
-   },
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/0002/4550719035153.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 10,
-   "install": {
-    "w": 53.7,
-    "d": 64.5,
-    "h": 152.0
-   },
-   "doors": 2,
-   "capacity_l": 156.0,
    "size_class": "small"
   },
   {
@@ -1731,7 +1738,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.d4l21eac.g00t3jpo.d4l22a68/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F3104531012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10635423%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000403/3104531012.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 9,
    "install": {
     "w": 58.0,
@@ -1762,7 +1769,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/aprice/4549980700877.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/premoa/cabinet/orj/20/0-4549980700877.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 8,
    "install": {
     "w": 60.0,
@@ -1792,41 +1799,10 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00t3zto.d4l21d33.g00t3zto.d4l22088/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F7619400%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10162360%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/12113165/imgrc0131617467.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 7,
    "doors": 4,
    "capacity_l": 428.0,
-   "size_class": "large"
-  },
-  {
-   "id": "fridge:GR-Y36SC",
-   "kind": "fridge",
-   "model": "GR-Y36SC",
-   "maker": "東芝",
-   "name": "東芝 冷蔵庫 GR-Y36SC",
-   "w": 60.0,
-   "d": 66.5,
-   "h": 175.7,
-   "evidence": "自動製氷:有外形寸法(約):幅600×奥行665×高さ1757mm",
-   "confidence": "中",
-   "listings": 4,
-   "agree": 1,
-   "price": 86000,
-   "price_max": 92836,
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.d4l2173e.g00r7ldo.d4l22f72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4904530136849%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15307421%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-    "yahoo": "https://store.shopping.yahoo.co.jp/y-kojima/4904530136832.html"
-   },
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/14939/00000014627232_a01.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 7,
-   "install": {
-    "w": 61.0,
-    "d": 68.1,
-    "h": 180.7
-   },
-   "doors": 3,
-   "capacity_l": 356.0,
    "size_class": "large"
   },
   {
@@ -1848,7 +1824,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4571526732677-21-18844.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/joshin_4571526732677-21-18844",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 7,
    "doors": 2,
    "capacity_l": 121.0,
@@ -1873,7 +1849,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4571526733773-21-373.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/joshin_4571526733773-21-373",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 7,
    "doors": 2,
    "capacity_l": 208.0,
@@ -1898,7 +1874,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insdenki-y/596417.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/insdenki-y_596417",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 7,
    "doors": 1,
    "capacity_l": 142.0,
@@ -1923,7 +1899,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00ptaho.d4l21661.g00ptaho.d4l22dac/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftno%2Ffj-hm7k-h%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftno%2Fi%2F10004457%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/tno/cabinet/p5/fj-hm7k_01_p5.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 6,
    "install": {
     "w": 53.5,
@@ -1954,7 +1930,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4550556174978-21-22201.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000503/3105879014.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 6,
    "doors": 5,
    "capacity_l": 408.0,
@@ -1979,7 +1955,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/irisplaza/h100883f.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h100883f",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 6,
    "doors": 6,
    "capacity_l": 400.0,
@@ -2005,7 +1981,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4573637003424-21-45211.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/urutoragion/cabinet/shopping261/mr-cx37ml-h.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 5,
    "doors": 3,
    "capacity_l": 365.0,
@@ -2031,7 +2007,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4904530145100-21-22057.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/0074/4904530145100.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 5,
    "install": {
     "w": 66.0,
@@ -2061,7 +2037,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4571526732684-21-18844.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/joshin_4571526732684-21-18844",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 4,
    "doors": 2,
    "capacity_l": 140.0,
@@ -2087,7 +2063,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/yamada-denki/3103348017.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/617/4549873183510.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 3,
    "install": {
     "w": 61.0,
@@ -2117,10 +2093,35 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4571526733919-21-373.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/joshin_4571526733919-21-373",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 3,
    "doors": 2,
    "capacity_l": 279.0,
+   "size_class": "small"
+  },
+  {
+   "id": "fridge:HR-D140KW",
+   "kind": "fridge",
+   "model": "HR-D140KW",
+   "maker": "ハイセンス",
+   "name": "ハイセンス 冷蔵庫 HR-D140KW",
+   "w": 48.1,
+   "d": 58.6,
+   "h": 112.7,
+   "evidence": "高さ調整可能棚・寸法(約):幅481×奥行586×高さ1127mm",
+   "confidence": "中",
+   "listings": 1,
+   "agree": 1,
+   "price": 32800,
+   "price_max": 32800,
+   "links": {
+    "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4571637980059-21-18844.html"
+   },
+   "img": "https://item-shopping.c.yimg.jp/i/g/joshin_4571637980059-21-18844",
+   "checked_at": "2026-12-06",
+   "reviews": 3,
+   "doors": 2,
+   "capacity_l": 135.0,
    "size_class": "small"
   },
   {
@@ -2142,7 +2143,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4571637980066-21-18844.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/joshin_4571637980066-21-18844",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 3,
    "doors": 2,
    "capacity_l": 135.0,
@@ -2167,7 +2168,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insdenki-y/100592.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/insdenki-y_100592",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 3,
    "doors": null,
    "capacity_l": 80.0,
@@ -2192,7 +2193,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4573637003462-21-22061.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/joshin_4573637003462-21-22061",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 3,
    "doors": 4,
    "capacity_l": 403.0,
@@ -2217,7 +2218,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F2113400054226s%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10321026%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nitori/cabinet/211340/imgrc0103321710.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 2,
    "doors": 3,
    "capacity_l": 271.0,
@@ -2242,7 +2243,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qt9uo.d4l21411.g00qt9uo.d4l22ef9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-denki%2F76665%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-denki%2Fi%2F10059354%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-denki/cabinet/shouhingazou/12/76665.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 2,
    "install": {
     "w": 60.0,
@@ -2251,32 +2252,6 @@
    },
    "doors": 3,
    "capacity_l": 400.0,
-   "size_class": "large"
-  },
-  {
-   "id": "fridge:IRSN-HF44A",
-   "kind": "fridge",
-   "model": "IRSN-HF44A",
-   "maker": "アイリスオーヤマ",
-   "name": "アイリスオーヤマ 冷蔵庫 IRSN-HF44A",
-   "w": 68.5,
-   "d": 69.9,
-   "h": 170.5,
-   "evidence": "蔵庫 ●商品サイズ(cm) 幅約68.5×奥行約69.9×高さ約170.5",
-   "confidence": "中",
-   "listings": 2,
-   "agree": 1,
-   "price": 173800,
-   "price_max": 193800,
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00tux1o.d4l21192.g00tux1o.d4l222ff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fs-kodawari%2F7619679%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fs-kodawari%2Fi%2F10007523%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-    "yahoo": "https://store.shopping.yahoo.co.jp/irisplaza/7619679.html"
-   },
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/s-kodawari/cabinet/11072962/11509656/12167158/108196_enet.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 2,
-   "doors": 6,
-   "capacity_l": 439.0,
    "size_class": "large"
   },
   {
@@ -2298,7 +2273,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00psjvo.d4l2108e.g00psjvo.d4l22ac8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry3%2F4549873158587%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftry3%2Fi%2F10033968%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/try3/cabinet/08981582/4549873158587.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 2,
    "doors": 1,
    "capacity_l": 73.0,
@@ -2323,7 +2298,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4549873229089-21-22057.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/joshin_4549873229089-21-22057",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 2,
    "doors": 6,
    "capacity_l": 485.0,
@@ -2348,36 +2323,67 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qwnlo.d4l21def.g00qwnlo.d4l2290a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kitchen%2F100883%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kitchen%2Fi%2F10116827%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kitchen/cabinet/jishahin33/imgrc0121600797.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 1,
    "doors": 6,
    "capacity_l": 503.0,
    "size_class": "large"
   },
   {
-   "id": "fridge:GR-W15BZ1",
+   "id": "fridge:IRGN-C50A",
    "kind": "fridge",
-   "model": "GR-W15BZ1",
-   "maker": "東芝",
-   "name": "東芝 冷蔵庫 GR-W15BZ1",
-   "w": 47.9,
-   "d": 58.2,
-   "h": 126.9,
-   "evidence": "5日にて発送外形寸法 *  幅47.9*奥行58.2*高さ126.9",
+   "model": "IRGN-C50A",
+   "maker": "アイリスオーヤマ",
+   "name": "アイリスオーヤマ 冷蔵庫 IRGN-C50A",
+   "w": 68.5,
+   "d": 69.9,
+   "h": 183.3,
+   "evidence": "表示 ●商品サイズ(cm) 幅約68.5×奥行約69.9×高さ約183.3",
    "confidence": "中",
-   "listings": 1,
+   "listings": 2,
    "agree": 1,
-   "price": 40180,
-   "price_max": 40180,
+   "price": 168000,
+   "price_max": 189800,
    "links": {
-    "yahoo": "https://store.shopping.yahoo.co.jp/nijiirogn/wss-21wly87rkr4i.html"
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qea1o.d4l211bc.g00qea1o.d4l22b80/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbungudo%2F100884%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbungudo%2Fi%2F10348265%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+    "yahoo": "https://store.shopping.yahoo.co.jp/irisplaza/h100884f.html"
    },
-   "img": "https://item-shopping.c.yimg.jp/i/g/nijiirogn_wss-21wly87rkr4i",
-   "checked_at": "2026-12-05",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/bungudo/cabinet/jishahin20/imgrc0324715491.jpg?_ex=300x300",
+   "checked_at": "2026-12-06",
    "reviews": 1,
-   "doors": 2,
-   "capacity_l": 153.0,
-   "size_class": "small"
+   "doors": 6,
+   "capacity_l": 503.0,
+   "size_class": "large"
+  },
+  {
+   "id": "fridge:GR-Y460FZ",
+   "kind": "fridge",
+   "model": "GR-Y460FZ",
+   "maker": "東芝",
+   "name": "東芝 冷蔵庫 GR-Y460FZ",
+   "w": 65.0,
+   "d": 65.2,
+   "h": 183.3,
+   "evidence": ": 有* 外形寸法(約): 幅650×奥行652×高さ1833mm",
+   "confidence": "中",
+   "listings": 2,
+   "agree": 1,
+   "price": 172800,
+   "price_max": 256460,
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00r8gxo.d4l21b9a.g00r8gxo.d4l22160/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpremoa%2F4904530129711%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpremoa%2Fi%2F11229494%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
+   },
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/premoa/cabinet/pics/986/4904530129711.jpg?_ex=300x300",
+   "checked_at": "2026-12-06",
+   "reviews": 1,
+   "install": {
+    "w": 66.0,
+    "d": 65.2,
+    "h": 188.3
+   },
+   "doors": 6,
+   "capacity_l": 461.0,
+   "size_class": "large"
   },
   {
    "id": "fridge:IRSD-13A",
@@ -2399,7 +2405,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insdenki-y/p513864.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/eleking/cabinet/jishahin49/imgrc0103608505.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 1474,
    "note": "商品説明に寸法が2通り以上あるため、大きいほうの値で判定",
    "dims_seen": [
@@ -2438,7 +2444,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insdenki-y/573712.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/eleking/cabinet/mbimg/i-44/imgrc0106711122.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 287,
    "note": "商品説明に寸法が2通り以上あるため、大きいほうの値で判定",
    "dims_seen": [
@@ -2476,7 +2482,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/petkan/573712.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/petkan_573712",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 42,
    "note": "商品説明に寸法が2通り以上あるため、大きいほうの値で判定",
    "dims_seen": [
@@ -2515,7 +2521,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insdenki-y/573828.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/eleking/cabinet/description/106620_240419/imgrc0105686916.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 1052,
    "capacity_kg": 6.0,
    "washer_type": "top"
@@ -2540,7 +2546,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/aprice/4571495430710.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/premoa/cabinet/pics/279/4571495430710.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 1013,
    "capacity_kg": 6.0,
    "washer_type": "top"
@@ -2564,7 +2570,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00r8gxo.d4l21b9a.g00r8gxo.d4l22160/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpremoa%2F4571495430680%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpremoa%2Fi%2F10677637%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/premoa/cabinet/pics/vari01/0-4571495430680v.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 1007,
    "capacity_kg": 7.0,
    "washer_type": "top"
@@ -2589,7 +2595,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/aprice/4571495430680.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/akindo/cabinet/l29/jw70wp01wh.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 970,
    "capacity_kg": 7.0,
    "washer_type": "top"
@@ -2614,8 +2620,8 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insdenki-y/517636.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/04746494/10288996/572874_rank.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 937,
+   "checked_at": "2026-12-06",
+   "reviews": 938,
    "capacity_kg": 4.5,
    "washer_type": "top"
   },
@@ -2638,7 +2644,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00r8gxo.d4l21b9a.g00r8gxo.d4l22160/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpremoa%2F4571495431410%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpremoa%2Fi%2F10832155%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/premoa/cabinet/pics/587/0-4571495433988.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 346,
    "capacity_kg": 5.0,
    "washer_type": "top"
@@ -2663,7 +2669,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/gbft/34-twwl-jgp6.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/7358/00000010712790_a01.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 317,
    "capacity_kg": 10.0,
    "washer_type": "top"
@@ -2687,7 +2693,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/petkan/572905.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/petkan_572905",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 264,
    "capacity_kg": 8.0,
    "washer_type": "drum"
@@ -2701,19 +2707,19 @@
    "w": 55.5,
    "d": 56.0,
    "h": 99.0,
-   "evidence": "I]\n■商品サイズ(cm):幅約55.5×奥行約56×高さ約99",
+   "evidence": "ルター●商品サイズ(cm):幅約55.5×奥行約56×高さ約99",
    "confidence": "高",
-   "listings": 21,
-   "agree": 14,
-   "price": 43396,
+   "listings": 23,
+   "agree": 15,
+   "price": 42540,
    "price_max": 57800,
    "links": {
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00sr5ao.d4l21560.g00sr5ao.d4l22332/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finsair%2F7359460%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Finsair%2Fi%2F10067534%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
     "yahoo": "https://store.shopping.yahoo.co.jp/d-price-ys/aw-7gm4-w.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/insair/cabinet/tasya175/7359460-p.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 238,
+   "checked_at": "2026-12-06",
+   "reviews": 240,
    "capacity_kg": 7.0,
    "washer_type": "top"
   },
@@ -2736,7 +2742,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insdenki-y/516583.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/insdenki-y_516583",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 148,
    "capacity_kg": 8.0,
    "washer_type": "drum"
@@ -2751,17 +2757,17 @@
    "d": 44.9,
    "h": 93.0,
    "evidence": "洗濯・脱水5.5kg・寸法:幅760×奥行449×高さ930mm",
-   "confidence": "中",
-   "listings": 6,
-   "agree": 1,
-   "price": 58855,
-   "price_max": 58855,
+   "confidence": "高",
+   "listings": 8,
+   "agree": 3,
+   "price": 57917,
+   "price_max": 60000,
    "links": {
-    "yahoo": "https://store.shopping.yahoo.co.jp/y-kojima/4902530117943.html"
+    "yahoo": "https://store.shopping.yahoo.co.jp/ebest/4902530117943.html"
    },
-   "img": "https://item-shopping.c.yimg.jp/i/g/y-kojima_4902530117943",
-   "checked_at": "2026-12-05",
-   "reviews": 117,
+   "img": "https://item-shopping.c.yimg.jp/i/g/ebest_4902530117943",
+   "checked_at": "2026-12-06",
+   "reviews": 130,
    "capacity_kg": 5.5,
    "washer_type": "twin"
   },
@@ -2785,7 +2791,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/e-kurashi/89955.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/012/main-89955.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 82,
    "capacity_kg": 8.0,
    "washer_type": "top"
@@ -2809,35 +2815,10 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/gion/ps-65as2-w.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/gion_ps-65as2-w",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 75,
    "capacity_kg": 6.5,
    "washer_type": "twin"
-  },
-  {
-   "id": "washer:AW-5GA4",
-   "kind": "washer",
-   "model": "AW-5GA4",
-   "maker": "東芝",
-   "name": "東芝 洗濯機 AW-5GA4",
-   "w": 55.5,
-   "d": 56.0,
-   "h": 97.0,
-   "evidence": "ト式糸くずフィルター・寸法:幅555×奥行560×高さ970mm",
-   "confidence": "中",
-   "listings": 8,
-   "agree": 1,
-   "price": 37906,
-   "price_max": 43010,
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.d4l2173e.g00r7ldo.d4l22f72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4904530129957%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14927786%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-    "yahoo": "https://store.shopping.yahoo.co.jp/best-denki/404568014.html"
-   },
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/10850/00000013386303_a01.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 68,
-   "capacity_kg": 5.0,
-   "washer_type": "top"
   },
   {
    "id": "washer:YWM-100",
@@ -2859,8 +2840,58 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/e-kurashi/89956.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/012/main-89956.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 68,
+   "capacity_kg": 10.0,
+   "washer_type": "top"
+  },
+  {
+   "id": "washer:AW-5GA4",
+   "kind": "washer",
+   "model": "AW-5GA4",
+   "maker": "東芝",
+   "name": "東芝 洗濯機 AW-5GA4",
+   "w": 55.5,
+   "d": 56.0,
+   "h": 97.0,
+   "evidence": "ト式糸くずフィルター・寸法:幅555×奥行560×高さ970mm",
+   "confidence": "中",
+   "listings": 7,
+   "agree": 1,
+   "price": 37906,
+   "price_max": 43010,
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.d4l2173e.g00r7ldo.d4l22f72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4904530129957%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14927786%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+    "yahoo": "https://store.shopping.yahoo.co.jp/best-denki/404568014.html"
+   },
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/10850/00000013386303_a01.jpg?_ex=300x300",
+   "checked_at": "2026-12-06",
+   "reviews": 55,
+   "capacity_kg": 5.0,
+   "washer_type": "top"
+  },
+  {
+   "id": "washer:JW-HD100A",
+   "kind": "washer",
+   "model": "JW-HD100A",
+   "maker": "ハイアール",
+   "name": "ハイアール 洗濯機 JW-HD100A",
+   "w": 59.0,
+   "d": 57.5,
+   "h": 94.0,
+   "evidence": "50mm●商品サイズ(cm)幅約59×奥行約57.5×高さ約94",
+   "confidence": "高",
+   "listings": 6,
+   "agree": 2,
+   "price": 57800,
+   "price_max": 65910,
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qwnlo.d4l21def.g00qwnlo.d4l2290a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kitchen%2F7296509%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kitchen%2Fi%2F10124096%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+    "yahoo": "https://store.shopping.yahoo.co.jp/yamada-denki/404195012.html"
+   },
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kitchen/cabinet/11074597/12301215/7296509.jpg?_ex=300x300",
+   "checked_at": "2026-12-06",
+   "reviews": 51,
    "capacity_kg": 10.0,
    "washer_type": "top"
   },
@@ -2883,7 +2914,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/e-kurashi/q2817.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/e-kurashi_q2817",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 37,
    "capacity_kg": 7.0,
    "washer_type": "top"
@@ -2907,7 +2938,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/yamada-denki/404139016.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/yamada-denki_404139016",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 30,
    "capacity_kg": 9.0,
    "washer_type": "drum"
@@ -2932,7 +2963,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4904530129940-21-483.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/10850/00000013386302_a01.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 23,
    "capacity_kg": 6.0,
    "washer_type": "top"
@@ -2956,7 +2987,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qn68o.d4l218aa.g00qn68o.d4l2288d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4571495438129%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-price%2Fi%2F11364401%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/1219/0-4571495438129.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 16,
    "capacity_kg": 10.0,
    "washer_type": "top"
@@ -2980,7 +3011,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/aprice/4550556185363.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/aprice_4550556185363",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 16,
    "capacity_kg": 7.0,
    "washer_type": "top"
@@ -3004,7 +3035,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/recommendo/b8-sp-nwm02.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/recommendo_b8-sp-nwm02",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 15,
    "capacity_kg": 7.0,
    "washer_type": "twin"
@@ -3028,7 +3059,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4904530125980-21-22250.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/joshin_4904530125980-21-22250",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 11,
    "capacity_kg": 8.0,
    "washer_type": "top"
@@ -3052,7 +3083,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/unidy-y/572874.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/unidy-y_572874",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 10,
    "capacity_kg": 5.0,
    "washer_type": "top"
@@ -3070,14 +3101,14 @@
    "confidence": "中",
    "listings": 4,
    "agree": 1,
-   "price": 94453,
-   "price_max": 104800,
+   "price": 92857,
+   "price_max": 95219,
    "links": {
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00pme3o.d4l21532.g00pme3o.d4l22dfa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftantan%2F3179243%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftantan%2Fi%2F13372033%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
     "yahoo": "https://store.shopping.yahoo.co.jp/a-denki/75971.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/tantan/cabinet/m003/179/3179243.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 9,
    "capacity_kg": 10.0,
    "washer_type": "top"
@@ -3101,7 +3132,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qn68o.d4l218aa.g00qn68o.d4l2288d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4571495438082%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-price%2Fi%2F11364400%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/1219/0-4571495438082.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 7,
    "capacity_kg": 8.0,
    "washer_type": "top"
@@ -3126,7 +3157,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/y-kojima/4549873218687.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/16812/00000015018634_a01.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 7,
    "capacity_kg": 8.0,
    "washer_type": "top"
@@ -3150,7 +3181,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/naco/ps65as2w.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/naco_ps65as2w",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 5,
    "capacity_kg": 6.5,
    "washer_type": "twin"
@@ -3174,7 +3205,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4571526732363-21-32889.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/joshin_4571526732363-21-32889",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 3,
    "capacity_kg": 4.5,
    "washer_type": "drum"
@@ -3198,7 +3229,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/e-kurashi/op-eaagn.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/e-kurashi_op-eaagn",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 2,
    "capacity_kg": 10.0,
    "washer_type": "drum"
@@ -3214,15 +3245,15 @@
    "h": 106.0,
    "evidence": "低振動・低騒音設計・寸法:幅639×奥行732×高さ1060mm",
    "confidence": "中",
-   "listings": 2,
+   "listings": 3,
    "agree": 1,
    "price": 341686,
-   "price_max": 346732,
+   "price_max": 375575,
    "links": {
     "yahoo": "https://store.shopping.yahoo.co.jp/joshin/4550719165294-21-21948.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/joshin_4550719165294-21-21948",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 2,
    "capacity_kg": 12.0,
    "washer_type": "drum"
@@ -3246,7 +3277,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00prkeo.d4l218b9.g00prkeo.d4l2265e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenetroom%2F7296508%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fenetroom%2Fi%2F10204757%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/tenposupport08/12023616/enet_7296508.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 1,
    "capacity_kg": 8.0,
    "washer_type": "top"
@@ -3270,7 +3301,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/2ndhand/drumwash02-60.html"
    },
    "img": "https://item-shopping.c.yimg.jp/i/g/2ndhand_drumwash02-60",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 1,
    "capacity_kg": 6.0,
    "washer_type": "drum"
@@ -3294,8 +3325,8 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00prkeo.d4l218b9.g00prkeo.d4l2265e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenetroom%2F573828%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fenetroom%2Fi%2F10177484%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/11375185/11760512/imgrc0100071123.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 1853,
+   "checked_at": "2026-12-06",
+   "reviews": 1854,
    "note": "商品説明に寸法が2通り以上あるため、大きいほうの値で判定",
    "dims_seen": [
     [
@@ -3332,7 +3363,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/irisplaza/h579638.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/12435589/tenposupport17/imgrc0131823502.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 1703,
    "note": "商品説明に寸法が2通り以上あるため、大きいほうの値で判定",
    "dims_seen": [
@@ -3370,7 +3401,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insair-y/514087.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/tenposupport24/imgrc0131369872.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 1420,
    "note": "商品説明に寸法が2通り以上あるため、大きいほうの値で判定",
    "dims_seen": [
@@ -3423,8 +3454,8 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/insdenki-y/509664.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/u-denki/cabinet/10834726/imgrc0107140412.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
-   "reviews": 1159,
+   "checked_at": "2026-12-06",
+   "reviews": 1160,
    "note": "商品説明に寸法が2通り以上あるため、大きいほうの値で判定",
    "dims_seen": [
     [
@@ -3466,7 +3497,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/irisplaza/104573.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/u-denki/cabinet/tenposupport07/13850207/115612.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 475,
    "note": "商品説明に寸法が2通り以上あるため、大きいほうの値で判定",
    "dims_seen": [
@@ -3509,7 +3540,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/irisplaza/h104381.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/tenposupport02/509663.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 299,
    "note": "商品説明に寸法が2通り以上あるため、大きいほうの値で判定",
    "dims_seen": [
@@ -3551,7 +3582,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qvevo.d4l21cf6.g00qvevo.d4l22645/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkadenrand%2F514087%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkadenrand%2Fi%2F10164462%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kadenrand/cabinet/11075038/13209852/13486961/imgrc0119533072.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 88,
    "note": "商品説明に寸法が2通り以上あるため、大きいほうの値で判定",
    "dims_seen": [
@@ -3589,7 +3620,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/irisplaza/112861f.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/tenpogmk02/116784_00.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 55,
    "note": "商品説明に寸法が2通り以上あるため、大きいほうの値で判定",
    "dims_seen": [
@@ -3627,7 +3658,7 @@
     "yahoo": "https://store.shopping.yahoo.co.jp/gardenliving-y/539030.html"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kaguin/cabinet/jishahin50/104573.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 23,
    "note": "商品説明に寸法が2通り以上あるため、大きいほうの値で判定",
    "dims_seen": [
@@ -3664,7 +3695,7 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qea0o.d4l21b57.g00qea0o.d4l22ce5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaguin%2F517556%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaguin%2Fi%2F10099437%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kaguin/cabinet/tenposupport20/113756sku.jpg?_ex=300x300",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-06",
    "reviews": 5,
    "note": "商品説明に寸法が2通り以上あるため、大きいほうの値で判定",
    "dims_seen": [
