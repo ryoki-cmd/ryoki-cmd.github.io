@@ -125,7 +125,7 @@ body:has(#f-guide:checked) [data-kind=money],body:has(#f-money:checked) [data-ki
 .article .cover{border-radius:var(--r-lg);aspect-ratio:4/3;object-fit:cover;object-position:center 40%;width:100%;margin:var(--s4) 0 0;box-shadow:var(--shadow)}
 .article .head{margin:var(--s4) 0 var(--s5)}
 .article .meta{font-size:.8rem;color:var(--sub);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:0 0 var(--s2)}
-.article h1{font-size:clamp(1.55rem,5.8vw,2.2rem);line-height:1.4;margin:0;text-align:left}
+.article h1{font-size:clamp(1.55rem,5.8vw,2.2rem);line-height:1.4;margin:0;text-align:left;word-break:auto-phrase;text-wrap:balance}
 .article .sub{color:var(--sub);margin:6px 0 0;font-size:1rem;line-height:1.6}
 .article .lead{color:var(--ink);margin:var(--s4) 0 0;line-height:1.85}
 .pr{display:inline-block;font-size:.72rem;font-weight:700;color:var(--accent-ink);border:1px solid var(--accent);border-radius:6px;padding:0 6px;line-height:1.6}
