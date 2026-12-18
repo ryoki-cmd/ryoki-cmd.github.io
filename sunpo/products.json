@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "sample": false,
  "types": [
   {
@@ -1151,7 +1151,7 @@
    "w": 74.0,
    "shop": "ニトリ",
    "price": 9990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -1179,7 +1179,7 @@
    "w": 37.0,
    "shop": "ニトリ",
    "price": 4990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -1207,7 +1207,7 @@
    "w": 19.2,
    "shop": "ニトリ",
    "price": 699,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -1239,7 +1239,7 @@
    "w": 38.9,
    "shop": "ニトリ",
    "price": 699,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -1271,7 +1271,7 @@
    "h": 66.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -1300,7 +1300,7 @@
    "h": 85.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -1329,7 +1329,7 @@
    "h": 105.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -1358,7 +1358,7 @@
    "h": 144.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -1387,7 +1387,7 @@
    "h": 66.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -1416,7 +1416,7 @@
    "h": 85.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -1445,7 +1445,7 @@
    "h": 105.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -1474,7 +1474,7 @@
    "h": 144.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -1503,7 +1503,7 @@
    "h": 66.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -1532,7 +1532,7 @@
    "h": 85.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -1561,7 +1561,7 @@
    "h": 105.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -1590,7 +1590,7 @@
    "h": 144.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -1619,7 +1619,7 @@
    "w": 19.2,
    "shop": "ニトリ",
    "price": 499,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -1651,7 +1651,7 @@
    "h": 12.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -1691,7 +1691,7 @@
    "h": 19.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -1731,7 +1731,7 @@
    "h": 25.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -1771,7 +1771,7 @@
    "h": 12.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -1811,7 +1811,7 @@
    "h": 19.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -1851,7 +1851,7 @@
    "h": 25.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -1891,7 +1891,7 @@
    "h": 23.6,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -1929,7 +1929,7 @@
    "h": 23.6,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -1967,7 +1967,7 @@
    "w": 38.0,
    "shop": "ニトリ",
    "price": 399,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -1999,7 +1999,7 @@
    "h": 33.3,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -2036,7 +2036,7 @@
    "h": 33.3,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -2073,7 +2073,7 @@
    "h": 33.3,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -2110,7 +2110,7 @@
    "h": 15.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -2152,7 +2152,7 @@
    "h": 18.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -2194,7 +2194,7 @@
    "h": 21.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -2236,7 +2236,7 @@
    "w": 39.0,
    "shop": "ニトリ",
    "price": 999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -2264,7 +2264,7 @@
    "h": 66.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -2295,7 +2295,7 @@
    "h": 85.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -2326,7 +2326,7 @@
    "h": 105.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -2357,7 +2357,7 @@
    "h": 144.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -2388,7 +2388,7 @@
    "h": 35.4,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -2426,7 +2426,7 @@
    "h": 35.4,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -2459,7 +2459,7 @@
    "w": 80.0,
    "shop": "ニトリ",
    "price": 29990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -2489,7 +2489,7 @@
    "w": 55.0,
    "shop": "ニトリ",
    "price": 1190,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "soft",
    "places": [
     "wall",
@@ -2519,7 +2519,7 @@
    "w": 34.0,
    "shop": "ニトリ",
    "price": 4490,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -2554,7 +2554,7 @@
    "w": 24.6,
    "shop": "ニトリ",
    "price": 799,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -2590,7 +2590,7 @@
    "h": 23.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -2625,7 +2625,7 @@
    "h": 23.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -2660,7 +2660,7 @@
    "w": 118.0,
    "shop": "ニトリ",
    "price": 29990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -2690,7 +2690,7 @@
    "w": 38.0,
    "shop": "ニトリ",
    "price": 1990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -2722,7 +2722,7 @@
    "w": 13.0,
    "shop": "ニトリ",
    "price": 899,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -2765,7 +2765,7 @@
    "w": 26.0,
    "shop": "ニトリ",
    "price": 1290,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -2805,7 +2805,7 @@
    "w": 26.0,
    "shop": "ニトリ",
    "price": 2490,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -2845,7 +2845,7 @@
    "w": 150.0,
    "shop": "ニトリ",
    "price": 19990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -2874,7 +2874,7 @@
    "w": 32.0,
    "shop": "ニトリ",
    "price": 1190,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -2906,7 +2906,7 @@
    "w": 19.1,
    "shop": "ニトリ",
    "price": 539,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -2931,34 +2931,6 @@
    "status": "自動抽出（未確認）"
   },
   {
-   "id": "nitori:10269087",
-   "name": "透明窓付き 衣類収納ボックス (RT7050 仕切り4マス)",
-   "d": 50.0,
-   "h": 30.0,
-   "w": 70.0,
-   "shop": "ニトリ",
-   "price": 1290,
-   "checked_at": "2026-12-18",
-   "type": "clothes_case",
-   "places": [
-    "oshiire",
-    "closet",
-    "bed"
-   ],
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F8490233%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10269087%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
-   },
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F8490233%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10269087%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-   "source": "rakuten",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nitori/cabinet/84902/849023301.jpg?_ex=300x300",
-   "src": "商品説明から抽出",
-   "evidence": "なしでも使えます【サイズ(約)】幅70×奥行50×高さ30cm",
-   "dim_kind": "外寸（表記から判断）",
-   "unit": "cm",
-   "confidence": "中",
-   "status": "自動抽出（未確認）"
-  },
-  {
    "id": "nitori:10276675",
    "name": "ルーター収納ボックス (幅40cm ホワイト)",
    "d": 15.5,
@@ -2966,7 +2938,7 @@
    "w": 39.5,
    "shop": "ニトリ",
    "price": 4290,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -2990,7 +2962,7 @@
    "w": 21.5,
    "shop": "ニトリ",
    "price": 1990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -3026,7 +2998,7 @@
    "w": 26.0,
    "shop": "ニトリ",
    "price": 2490,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -3062,7 +3034,7 @@
    "w": 38.7,
    "shop": "ニトリ",
    "price": 719,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -3094,7 +3066,7 @@
    "h": 23.6,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -3127,7 +3099,7 @@
    "h": 6.8,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -3153,6 +3125,37 @@
    "status": "自動抽出（未確認）"
   },
   {
+   "id": "nitori:10263523",
+   "name": "フタ付き収納ボックス Nロビン ワイド ホワイト",
+   "d": 37.0,
+   "h": 20.0,
+   "w": 70.0,
+   "shop": "ニトリ",
+   "price": 1190,
+   "checked_at": "2026-12-19",
+   "type": "lid_box",
+   "places": [
+    "wall",
+    "fridge-top",
+    "oshiire",
+    "closet",
+    "steelrack",
+    "bed"
+   ],
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F8430799%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10263523%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
+   },
+   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F8430799%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10263523%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+   "source": "rakuten",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nitori/cabinet/84307/843079901.jpg?_ex=300x300",
+   "src": "商品説明から抽出",
+   "evidence": "材:ポリプロピレンサイズ(約):幅70×奥行37×高さ20cm",
+   "dim_kind": "外寸（表記から判断）",
+   "unit": "cm",
+   "confidence": "中",
+   "status": "自動抽出（未確認）"
+  },
+  {
    "id": "nitori:10329855",
    "name": "ファイルスタンド(NN01)",
    "d": 26.0,
@@ -3160,7 +3163,7 @@
    "w": 10.0,
    "shop": "ニトリ",
    "price": 999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -3196,7 +3199,7 @@
    "w": 59.0,
    "shop": "ニトリ",
    "price": 17990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -3226,7 +3229,7 @@
    "h": 180.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "hanger_rack",
    "places": [],
    "links": {
@@ -3256,7 +3259,7 @@
    "h": 39.6,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "hanger_rack",
    "places": [],
    "links": {
@@ -3286,7 +3289,7 @@
    "w": 20.0,
    "shop": "ニトリ",
    "price": 14990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -3317,7 +3320,7 @@
    "w": 24.0,
    "shop": "ニトリ",
    "price": 1397,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -3350,7 +3353,7 @@
    "h": 6.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -3377,7 +3380,7 @@
    "h": 6.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -3404,7 +3407,7 @@
    "w": 45.0,
    "shop": "ニトリ",
    "price": 16790,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -3428,7 +3431,7 @@
    "w": 40.0,
    "shop": "ニトリ",
    "price": 19990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -3459,7 +3462,7 @@
    "w": 46.7,
    "shop": "ニトリ",
    "price": 5990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -3499,7 +3502,7 @@
    "w": 20.0,
    "shop": "ニトリ",
    "price": 699,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -3539,7 +3542,7 @@
    "w": 38.0,
    "shop": "ニトリ",
    "price": 1490,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -3571,7 +3574,7 @@
    "w": 19.0,
    "shop": "ニトリ",
    "price": 999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -3603,7 +3606,7 @@
    "w": 26.0,
    "shop": "ニトリ",
    "price": 799,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -3639,7 +3642,7 @@
    "h": 60.3,
    "shop": "ニトリ",
    "price": 6978,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -3670,7 +3673,7 @@
    "h": 13.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -3697,7 +3700,7 @@
    "h": 13.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -3724,7 +3727,7 @@
    "h": 13.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -3751,7 +3754,7 @@
    "h": 13.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -3788,7 +3791,7 @@
    "h": 9.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -3836,7 +3839,7 @@
    "w": 17.4,
    "shop": "ニトリ",
    "price": 999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -3883,7 +3886,7 @@
    "w": 25.5,
    "shop": "ニトリ",
    "price": 1290,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -3919,7 +3922,7 @@
    "w": 26.8,
    "shop": "ニトリ",
    "price": 1990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -3966,7 +3969,7 @@
    "h": 4.5,
    "shop": "ニトリ",
    "price": 2340,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -4003,7 +4006,7 @@
    "h": 39.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -4044,7 +4047,7 @@
    "h": 39.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -4085,7 +4088,7 @@
    "w": 13.0,
    "shop": "ニトリ",
    "price": 1190,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -4116,7 +4119,7 @@
    "w": 45.0,
    "shop": "ニトリ",
    "price": 2490,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -4156,7 +4159,7 @@
    "w": 26.0,
    "shop": "ニトリ",
    "price": 2990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -4192,7 +4195,7 @@
    "w": 13.0,
    "shop": "ニトリ",
    "price": 7966,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -4229,7 +4232,7 @@
    "h": 6.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -4257,7 +4260,7 @@
    "h": 6.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -4285,7 +4288,7 @@
    "w": 18.2,
    "shop": "ニトリ",
    "price": 3490,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -4316,7 +4319,7 @@
    "h": 75.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -4348,7 +4351,7 @@
    "h": 75.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -4380,7 +4383,7 @@
    "w": 12.5,
    "shop": "ニトリ",
    "price": 2990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -4411,7 +4414,7 @@
    "h": 89.0,
    "shop": "ニトリ",
    "price": 5489,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -4442,7 +4445,7 @@
    "h": 24.1,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -4477,7 +4480,7 @@
    "h": 24.1,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -4512,7 +4515,7 @@
    "h": 24.1,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -4547,7 +4550,7 @@
    "w": 39.0,
    "shop": "ニトリ",
    "price": 1290,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -4578,7 +4581,7 @@
    "h": 54.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "hanging",
    "places": [],
    "links": {
@@ -4603,7 +4606,7 @@
    "h": 58.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "hanging",
    "places": [],
    "links": {
@@ -4628,7 +4631,7 @@
    "h": 10.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "hanging",
    "places": [],
    "links": {
@@ -4653,7 +4656,7 @@
    "h": 10.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "hanging",
    "places": [],
    "links": {
@@ -4678,7 +4681,7 @@
    "h": 10.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "hanging",
    "places": [],
    "links": {
@@ -4703,7 +4706,7 @@
    "w": 25.0,
    "shop": "ニトリ",
    "price": 799,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "hanging",
    "places": [],
    "links": {
@@ -4727,7 +4730,7 @@
    "h": 62.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -4763,7 +4766,7 @@
    "h": 81.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -4799,7 +4802,7 @@
    "h": 99.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -4835,7 +4838,7 @@
    "h": 81.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -4871,7 +4874,7 @@
    "h": 99.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -4907,7 +4910,7 @@
    "w": 41.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 3480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -4936,7 +4939,7 @@
    "w": 39.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 4980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -4975,7 +4978,7 @@
    "h": 81.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -5006,7 +5009,7 @@
    "h": 99.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -5037,7 +5040,7 @@
    "w": 56.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 10980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -5072,7 +5075,7 @@
    "w": 39.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 18800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -5111,7 +5114,7 @@
    "h": 81.6,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -5142,7 +5145,7 @@
    "h": 81.6,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -5173,7 +5176,7 @@
    "h": 81.6,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -5204,7 +5207,7 @@
    "w": 39.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -5244,7 +5247,7 @@
    "w": 39.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 9480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -5283,7 +5286,7 @@
    "w": 78.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 4191,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -5319,7 +5322,7 @@
    "w": 73.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 15980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -5354,7 +5357,7 @@
    "w": 35.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 16800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -5388,7 +5391,7 @@
    "w": 78.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5300,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -5424,7 +5427,7 @@
    "w": 79.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 18480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -5454,7 +5457,7 @@
    "w": 40.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 4700,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -5485,7 +5488,7 @@
    "w": 30.9,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5918,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -5518,7 +5521,7 @@
    "w": 32.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5280,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -5554,7 +5557,7 @@
    "w": 46.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 9980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -5587,7 +5590,7 @@
    "w": 30.9,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5258,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -5620,7 +5623,7 @@
    "w": 39.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 2080,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -5659,7 +5662,7 @@
    "w": 35.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5680,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -5704,7 +5707,7 @@
    "w": 53.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 7898,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -5739,7 +5742,7 @@
    "w": 35.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1881,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -5772,7 +5775,7 @@
    "w": 56.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 11980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -5802,7 +5805,7 @@
    "w": 54.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 2480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -5838,7 +5841,7 @@
    "w": 41.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 2480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -5867,7 +5870,7 @@
    "w": 41.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 2280,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -5896,7 +5899,7 @@
    "w": 60.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5700,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -5920,7 +5923,7 @@
    "w": 41.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1760,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -5949,7 +5952,7 @@
    "w": 41.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 2480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -5978,7 +5981,7 @@
    "w": 130.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 15180,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -6009,7 +6012,7 @@
    "w": 60.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 3340,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -6049,7 +6052,7 @@
    "w": 37.6,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 8400,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -6088,7 +6091,7 @@
    "w": 39.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5550,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -6127,7 +6130,7 @@
    "w": 22.2,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 3480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -6157,7 +6160,7 @@
    "w": 15.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 900,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -6194,7 +6197,7 @@
    "w": 15.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 900,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -6231,7 +6234,7 @@
    "w": 16.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1137,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -6267,7 +6270,7 @@
    "w": 7.7,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 991,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -6303,7 +6306,7 @@
    "w": 15.2,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1001,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -6344,7 +6347,7 @@
    "w": 10.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -6381,7 +6384,7 @@
    "w": 13.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 891,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -6417,7 +6420,7 @@
    "w": 26.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1090,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -6453,7 +6456,7 @@
    "w": 10.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -6483,41 +6486,6 @@
    "set_available": true
   },
   {
-   "id": "irisplaza-r:10134858",
-   "name": "収納ケース 引き出し プラスチック クリア クローゼット収納",
-   "d": 50.0,
-   "h": 59.0,
-   "w": 39.0,
-   "shop": "アイリスオーヤマ公式 楽天市場店",
-   "price": 4600,
-   "checked_at": "2026-12-18",
-   "type": "chest_multi",
-   "places": [
-    "wash-gap",
-    "oshiire",
-    "closet",
-    "desk",
-    "counter"
-   ],
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00t3zto.d4l21d33.g00t3zto.d4l22088/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F288060%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10134858%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
-   },
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00t3zto.d4l21d33.g00t3zto.d4l22088/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F288060%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10134858%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-   "source": "rakuten",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/11073544/13177444/imgrc0119364217.jpg?_ex=300x300",
-   "src": "商品説明から抽出",
-   "inner": {
-    "w": 31.8,
-    "d": 45.0,
-    "h": 16.2
-   },
-   "evidence": "様組立★ ●商品サイズ(cm) 幅約39×奥行約50×高さ約59",
-   "dim_kind": "外寸（表記から判断）",
-   "unit": "cm",
-   "confidence": "中",
-   "status": "自動抽出（未確認）"
-  },
-  {
    "id": "irisplaza-r:10135018",
    "name": "チェスト 収納ケース 3段 キャスター付 引出し",
    "d": 50.0,
@@ -6525,7 +6493,7 @@
    "w": 39.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 8580,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -6560,7 +6528,7 @@
    "w": 73.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 13068,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -6588,6 +6556,41 @@
    "status": "自動抽出（未確認）"
   },
   {
+   "id": "irisplaza-r:10134858",
+   "name": "収納ケース 引き出し プラスチック クリア クローゼット収納",
+   "d": 50.0,
+   "h": 59.0,
+   "w": 39.0,
+   "shop": "アイリスオーヤマ公式 楽天市場店",
+   "price": 4600,
+   "checked_at": "2026-12-19",
+   "type": "chest_multi",
+   "places": [
+    "wash-gap",
+    "oshiire",
+    "closet",
+    "desk",
+    "counter"
+   ],
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00t3zto.d4l21d33.g00t3zto.d4l22088/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F288060%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10134858%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
+   },
+   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00t3zto.d4l21d33.g00t3zto.d4l22088/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F288060%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10134858%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+   "source": "rakuten",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/11073544/13177444/imgrc0119364217.jpg?_ex=300x300",
+   "src": "商品説明から抽出",
+   "inner": {
+    "w": 31.8,
+    "d": 45.0,
+    "h": 16.2
+   },
+   "evidence": "様組立★ ●商品サイズ(cm) 幅約39×奥行約50×高さ約59",
+   "dim_kind": "外寸（表記から判断）",
+   "unit": "cm",
+   "confidence": "中",
+   "status": "自動抽出（未確認）"
+  },
+  {
    "id": "irisplaza-r:10007458",
    "name": "レターケース 引き出し",
    "d": 39.0,
@@ -6595,7 +6598,7 @@
    "w": 32.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 7280,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -6631,7 +6634,7 @@
    "w": 54.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5358,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -6666,7 +6669,7 @@
    "w": 79.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 20680,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -6696,7 +6699,7 @@
    "w": 26.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5880,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -6725,7 +6728,7 @@
    "w": 27.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1331,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -6764,7 +6767,7 @@
    "w": 38.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1780,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -6800,7 +6803,7 @@
    "h": 38.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -6838,7 +6841,7 @@
    "h": 27.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -6876,7 +6879,7 @@
    "h": 38.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -6914,7 +6917,7 @@
    "h": 27.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -6952,7 +6955,7 @@
    "w": 38.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 4980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -6984,7 +6987,7 @@
    "w": 38.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 2080,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -7018,7 +7021,7 @@
    "w": 26.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 3180,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -7050,7 +7053,7 @@
    "w": 38.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 4580,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -7082,7 +7085,7 @@
    "w": 38.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1380,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -7121,7 +7124,7 @@
    "w": 26.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1870,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -7155,7 +7158,7 @@
    "w": 38.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1430,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -7194,7 +7197,7 @@
    "w": 38.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1881,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -7226,7 +7229,7 @@
    "w": 38.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1570,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -7263,7 +7266,7 @@
    "w": 27.6,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 2101,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -7300,7 +7303,7 @@
    "h": 10.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -7327,7 +7330,7 @@
    "h": 5.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -7354,7 +7357,7 @@
    "w": 13.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 490,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -7380,7 +7383,7 @@
    "w": 20.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 610,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -7406,7 +7409,7 @@
    "w": 10.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 820,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -7432,7 +7435,7 @@
    "w": 10.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 370,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -7458,7 +7461,7 @@
    "w": 20.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 490,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -7484,7 +7487,7 @@
    "w": 42.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 2700,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -7524,7 +7527,7 @@
    "w": 20.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 4700,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -7560,7 +7563,7 @@
    "w": 26.7,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5920,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -7596,7 +7599,7 @@
    "w": 42.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 2011,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -7636,7 +7639,7 @@
    "w": 41.6,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1280,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -7676,7 +7679,7 @@
    "w": 22.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 17800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -7703,7 +7706,7 @@
    "h": 82.7,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -7735,7 +7738,7 @@
    "h": 82.7,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -7767,7 +7770,7 @@
    "h": 82.7,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -7799,7 +7802,7 @@
    "w": 20.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 8809,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -7829,7 +7832,7 @@
    "w": 39.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 3280,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -7856,7 +7859,7 @@
    "w": 22.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 3060,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "kitchen_wagon",
    "places": [
     "wash-gap",
@@ -7883,7 +7886,7 @@
    "w": 20.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5582,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -7919,7 +7922,7 @@
    "w": 33.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 3166,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "kitchen_wagon",
    "places": [
     "wash-gap",
@@ -7946,7 +7949,7 @@
    "h": 80.8,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "kitchen_wagon",
    "places": [
     "wash-gap",
@@ -7974,7 +7977,7 @@
    "h": 80.8,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "kitchen_wagon",
    "places": [
     "wash-gap",
@@ -8002,7 +8005,7 @@
    "h": 71.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -8034,7 +8037,7 @@
    "h": 73.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -8066,7 +8069,7 @@
    "h": 62.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -8098,7 +8101,7 @@
    "h": 64.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -8130,7 +8133,7 @@
    "w": 15.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 12900,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -8161,7 +8164,7 @@
    "w": 40.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 4980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -8197,7 +8200,7 @@
    "w": 20.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5358,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -8228,7 +8231,7 @@
    "w": 40.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 13800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -8264,7 +8267,7 @@
    "w": 44.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 10100,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -8300,7 +8303,7 @@
    "w": 37.6,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -8333,7 +8336,7 @@
    "w": 44.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 16225,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -8368,7 +8371,7 @@
    "w": 26.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -8396,7 +8399,7 @@
    "h": 15.2,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -8431,7 +8434,7 @@
    "h": 25.2,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -8466,7 +8469,7 @@
    "h": 35.2,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -8501,7 +8504,7 @@
    "w": 18.5,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 1580,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -8542,7 +8545,7 @@
    "w": 17.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 1980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "media",
    "places": [
     "colorbox",
@@ -8568,39 +8571,6 @@
    "status": "自動抽出（未確認）"
   },
   {
-   "id": "tenmafitsworld:10000303",
-   "name": "CDいれと庫cd収納ケースcd収納ボックス 収納ケース CD",
-   "d": 45.0,
-   "h": 15.0,
-   "w": 17.5,
-   "shop": "テンマフィッツワールド楽天市場店",
-   "price": 1580,
-   "checked_at": "2026-12-18",
-   "type": "media",
-   "places": [
-    "colorbox",
-    "tvboard",
-    "bookshelf"
-   ],
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qg64o.d4l2117d.g00qg64o.d4l22008/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenmafitsworld%2F4904746423498%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftenmafitsworld%2Fi%2F10000303%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
-   },
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qg64o.d4l2117d.g00qg64o.d4l22008/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenmafitsworld%2F4904746423498%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftenmafitsworld%2Fi%2F10000303%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-   "source": "rakuten",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/tenmafitsworld/cabinet/iretoko/4904746423498_r4.jpg?_ex=300x300",
-   "src": "商品説明から抽出",
-   "inner": {
-    "w": 14.5,
-    "d": 39.5,
-    "h": 13.0
-   },
-   "evidence": "オールクリア 最大外寸(約) 幅17.5×奥行45×高さ15cm",
-   "dim_kind": "外寸",
-   "unit": "cm",
-   "confidence": "高",
-   "status": "自動抽出（未確認）"
-  },
-  {
    "id": "tenmafitsworld:10000306",
    "name": "文庫本いれと庫 収納ケース 文庫本 本 収納 ケース",
    "d": 45.0,
@@ -8608,7 +8578,7 @@
    "w": 14.5,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 1480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "media",
    "places": [
     "colorbox",
@@ -8641,7 +8611,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 4980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -8680,7 +8650,7 @@
    "w": 17.5,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 1580,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "media",
    "places": [
     "colorbox",
@@ -8713,7 +8683,7 @@
    "w": 19.5,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 2380,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "media",
    "places": [
     "colorbox",
@@ -8746,7 +8716,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 5480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -8778,39 +8748,6 @@
    "status": "自動抽出（未確認）"
   },
   {
-   "id": "tenmafitsworld:10000311",
-   "name": "本棚 大容量 コミック本いれと庫 ワイド収納ケース",
-   "d": 46.5,
-   "h": 16.5,
-   "w": 41.0,
-   "shop": "テンマフィッツワールド楽天市場店",
-   "price": 2680,
-   "checked_at": "2026-12-18",
-   "type": "media",
-   "places": [
-    "colorbox",
-    "tvboard",
-    "bookshelf"
-   ],
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qg64o.d4l2117d.g00qg64o.d4l22008/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenmafitsworld%2F4904746423795%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftenmafitsworld%2Fi%2F10000311%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
-   },
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qg64o.d4l2117d.g00qg64o.d4l22008/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenmafitsworld%2F4904746423795%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftenmafitsworld%2Fi%2F10000311%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-   "source": "rakuten",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/tenmafitsworld/cabinet/iretoko/4904746423795_r4.jpg?_ex=300x300",
-   "src": "商品説明から抽出",
-   "inner": {
-    "w": 37.0,
-    "d": 39.0,
-    "h": 13.0
-   },
-   "evidence": "オールクリア 最大外寸(約) 幅41×奥行46.5×高さ16.5cm",
-   "dim_kind": "外寸",
-   "unit": "cm",
-   "confidence": "高",
-   "status": "自動抽出（未確認）"
-  },
-  {
    "id": "tenmafitsworld:10000217",
    "name": "インロック 350M衣装ケース プラスチック 収納ケース",
    "d": 74.0,
@@ -8818,7 +8755,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 3780,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -8851,7 +8788,7 @@
    "w": 29.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 2680,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "media",
    "places": [
     "colorbox",
@@ -8884,7 +8821,7 @@
    "w": 35.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 2180,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -8923,7 +8860,7 @@
    "w": 29.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 1980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -8962,7 +8899,7 @@
    "w": 44.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 5980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9001,7 +8938,7 @@
    "w": 35.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 2380,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9040,7 +8977,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 1980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -9073,7 +9010,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 4480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9112,7 +9049,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 5480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9151,7 +9088,7 @@
    "w": 42.5,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 3280,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "media",
    "places": [
     "colorbox",
@@ -9184,7 +9121,7 @@
    "w": 44.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 3980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -9217,7 +9154,7 @@
    "w": 44.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 6480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9256,7 +9193,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 3480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -9282,45 +9219,6 @@
    "status": "自動抽出（未確認）"
   },
   {
-   "id": "tenmafitsworld:10000225",
-   "name": "フィッツケース クローゼット ワイドM-53 クラシック",
-   "d": 53.0,
-   "h": 23.0,
-   "w": 44.0,
-   "shop": "テンマフィッツワールド楽天市場店",
-   "price": 5480,
-   "checked_at": "2026-12-18",
-   "type": "drawer_case",
-   "places": [
-    "sink",
-    "washbasin",
-    "oshiire",
-    "closet",
-    "colorbox",
-    "steelrack",
-    "bed",
-    "desk",
-    "counter"
-   ],
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qg64o.d4l2117d.g00qg64o.d4l22008/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenmafitsworld%2F4904746298188%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftenmafitsworld%2Fi%2F10000225%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
-   },
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qg64o.d4l2117d.g00qg64o.d4l22008/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenmafitsworld%2F4904746298188%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftenmafitsworld%2Fi%2F10000225%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-   "source": "rakuten",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/tenmafitsworld/cabinet/fits/closet/4904746298188_r5.jpg?_ex=300x300",
-   "src": "商品説明から抽出",
-   "inner": {
-    "w": 38.7,
-    "d": 47.8,
-    "h": 17.6
-   },
-   "evidence": "ー カプチーノ 最大外寸(約) 幅44×奥行53×高さ23cm",
-   "dim_kind": "外寸",
-   "unit": "cm",
-   "confidence": "高",
-   "status": "自動抽出（未確認）"
-  },
-  {
    "id": "tenmafitsworld:10000221",
    "name": "フィッツケース クローゼット L-30 クラシック",
    "d": 53.0,
@@ -9328,7 +9226,7 @@
    "w": 30.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 4980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9367,7 +9265,7 @@
    "h": 22.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9407,7 +9305,7 @@
    "h": 31.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9447,7 +9345,7 @@
    "h": 41.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9487,7 +9385,7 @@
    "h": 22.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9527,7 +9425,7 @@
    "h": 31.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9567,7 +9465,7 @@
    "h": 41.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9607,7 +9505,7 @@
    "h": 31.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9640,6 +9538,72 @@
    "status": "自動抽出（未確認）"
   },
   {
+   "id": "tenmafitsworld:10000250",
+   "name": "インロック 300M ハーフ衣装ケース プラスチック",
+   "d": 55.0,
+   "h": 30.0,
+   "w": 39.0,
+   "shop": "テンマフィッツワールド楽天市場店",
+   "price": 2980,
+   "checked_at": "2026-12-19",
+   "type": "clothes_case",
+   "places": [
+    "oshiire",
+    "closet",
+    "bed"
+   ],
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qg64o.d4l2117d.g00qg64o.d4l22008/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenmafitsworld%2F4904746279286%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftenmafitsworld%2Fi%2F10000250%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
+   },
+   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qg64o.d4l2117d.g00qg64o.d4l22008/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenmafitsworld%2F4904746279286%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftenmafitsworld%2Fi%2F10000250%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+   "source": "rakuten",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/tenmafitsworld/cabinet/inlock/4904746279286_r2.jpg?_ex=300x300",
+   "src": "商品説明から抽出",
+   "inner": {
+    "w": 32.4,
+    "d": 46.3,
+    "h": 26.9
+   },
+   "evidence": "カラー クリア 最大外寸(約) 幅39×奥行55×高さ30cm",
+   "dim_kind": "外寸",
+   "unit": "cm",
+   "confidence": "高",
+   "status": "自動抽出（未確認）"
+  },
+  {
+   "id": "tenmafitsworld:10000420",
+   "name": "CDいれと庫 ライト収納ケース CD 収納 ケース シンプル",
+   "d": 30.0,
+   "h": 15.0,
+   "w": 17.5,
+   "shop": "テンマフィッツワールド楽天市場店",
+   "price": 1480,
+   "checked_at": "2026-12-19",
+   "type": "media",
+   "places": [
+    "colorbox",
+    "tvboard",
+    "bookshelf"
+   ],
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qg64o.d4l2117d.g00qg64o.d4l22008/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenmafitsworld%2F4904746057808%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftenmafitsworld%2Fi%2F10000420%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
+   },
+   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qg64o.d4l2117d.g00qg64o.d4l22008/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenmafitsworld%2F4904746057808%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftenmafitsworld%2Fi%2F10000420%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+   "source": "rakuten",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/tenmafitsworld/cabinet/iretoko/4904746057808_r4.jpg?_ex=300x300",
+   "src": "商品説明から抽出",
+   "inner": {
+    "w": 14.5,
+    "d": 24.5,
+    "h": 13.5
+   },
+   "evidence": "オールクリア 最大外寸(約) 幅17.5×奥行30×高さ15cm",
+   "dim_kind": "外寸",
+   "unit": "cm",
+   "confidence": "高",
+   "status": "自動抽出（未確認）"
+  },
+  {
    "id": "tenmafitsworld:10005995",
    "name": "フィッツ キャリーファイルボックス 収納 収納ボックス",
    "d": 33.0,
@@ -9647,7 +9611,7 @@
    "w": 10.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 2480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "file_box",
    "places": [
     "sink",
@@ -9683,7 +9647,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 3680,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9722,7 +9686,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 4480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9761,7 +9725,7 @@
    "w": 18.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 1980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9795,7 +9759,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 4980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9829,7 +9793,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 1980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -9862,7 +9826,7 @@
    "w": 30.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 2480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -9903,7 +9867,7 @@
    "w": 15.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 780,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9937,7 +9901,7 @@
    "w": 15.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 680,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -9971,7 +9935,7 @@
    "w": 63.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 9980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -10016,7 +9980,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 7480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -10042,6 +10006,45 @@
    "status": "自動抽出（未確認）"
   },
   {
+   "id": "tenmafitsworld:10000575",
+   "name": "たっぷり収納ケース 74M ホワイト収納ケース プラスチック",
+   "d": 74.0,
+   "h": 23.0,
+   "w": 39.0,
+   "shop": "テンマフィッツワールド楽天市場店",
+   "price": 3980,
+   "checked_at": "2026-12-19",
+   "type": "drawer_case",
+   "places": [
+    "sink",
+    "washbasin",
+    "oshiire",
+    "closet",
+    "colorbox",
+    "steelrack",
+    "bed",
+    "desk",
+    "counter"
+   ],
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qg64o.d4l2117d.g00qg64o.d4l22008/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenmafitsworld%2F4904746059741%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftenmafitsworld%2Fi%2F10000575%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
+   },
+   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qg64o.d4l2117d.g00qg64o.d4l22008/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenmafitsworld%2F4904746059741%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftenmafitsworld%2Fi%2F10000575%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+   "source": "rakuten",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/tenmafitsworld/cabinet/item-img2/4904746059741.jpg?_ex=300x300",
+   "src": "商品説明から抽出",
+   "inner": {
+    "w": 34.5,
+    "d": 69.0,
+    "h": 17.5
+   },
+   "evidence": "ラー ホワイト 最大外寸(約) 幅39×奥行74×高さ23cm",
+   "dim_kind": "外寸",
+   "unit": "cm",
+   "confidence": "高",
+   "status": "自動抽出（未確認）"
+  },
+  {
    "id": "tenmafitsworld:10004986",
    "name": "フィッツワーク",
    "d": 16.0,
@@ -10049,7 +10052,7 @@
    "w": 45.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 1980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -10083,7 +10086,7 @@
    "w": 33.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 5980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -10114,7 +10117,7 @@
    "w": 22.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 4980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -10145,7 +10148,7 @@
    "w": 33.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 4980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -10176,7 +10179,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 1680,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -10209,7 +10212,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 8980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -10244,7 +10247,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 1680,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -10277,7 +10280,7 @@
    "w": 22.5,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 2980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -10316,7 +10319,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 3480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -10349,7 +10352,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 1480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -10382,7 +10385,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 3980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -10415,7 +10418,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 2480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -10448,7 +10451,7 @@
    "h": 30.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -10483,7 +10486,7 @@
    "w": 39.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 3480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -10516,7 +10519,7 @@
    "w": 44.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 11480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -10555,7 +10558,7 @@
    "w": 45.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 9980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -10594,7 +10597,7 @@
    "h": 31.0,
    "shop": "ニトリ",
    "price": 7380,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "stove",
@@ -10627,7 +10630,7 @@
    "h": 31.0,
    "shop": "ニトリ",
    "price": 4884,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "stove",
@@ -10660,7 +10663,7 @@
    "h": 60.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -10685,7 +10688,7 @@
    "h": 60.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -10710,7 +10713,7 @@
    "h": 60.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -10735,7 +10738,7 @@
    "h": 10.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -10767,7 +10770,7 @@
    "h": 16.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -10792,7 +10795,7 @@
    "w": 72.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 7359,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -10818,7 +10821,7 @@
    "h": 14.8,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "media",
    "places": [
     "colorbox",
@@ -10847,7 +10850,7 @@
    "h": 25.6,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "media",
    "places": [
     "colorbox",
@@ -10876,7 +10879,7 @@
    "w": 72.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 12800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -10908,7 +10911,7 @@
    "w": 46.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 3480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -10941,7 +10944,7 @@
    "w": 118.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 13000,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -10965,7 +10968,7 @@
    "w": 99.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 11880,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -10989,7 +10992,7 @@
    "w": 72.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 3480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -11020,7 +11023,7 @@
    "w": 23.2,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1500,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "media",
    "places": [
     "colorbox",
@@ -11048,7 +11051,7 @@
    "h": 50.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -11075,7 +11078,7 @@
    "h": 20.8,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -11102,7 +11105,7 @@
    "h": 50.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -11129,7 +11132,7 @@
    "w": 47.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 9180,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -11161,7 +11164,7 @@
    "w": 47.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 2280,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -11192,7 +11195,7 @@
    "w": 96.8,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 7980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -11218,7 +11221,7 @@
    "w": 137.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 17578,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -11242,7 +11245,7 @@
    "w": 208.0,
    "shop": "ニトリ",
    "price": 15990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -11268,7 +11271,7 @@
    "w": 75.0,
    "shop": "ニトリ",
    "price": 1490,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -11294,7 +11297,7 @@
    "w": 75.0,
    "shop": "ニトリ",
    "price": 1490,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -11320,7 +11323,7 @@
    "w": 75.0,
    "shop": "ニトリ",
    "price": 1990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -11346,7 +11349,7 @@
    "w": 75.0,
    "shop": "ニトリ",
    "price": 1990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -11372,7 +11375,7 @@
    "h": 22.3,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -11409,7 +11412,7 @@
    "h": 22.3,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -11446,7 +11449,7 @@
    "w": 30.9,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5358,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -11481,7 +11484,7 @@
    "w": 20.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 6477,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -11512,7 +11515,7 @@
    "w": 19.8,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 10210,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -11543,7 +11546,7 @@
    "w": 17.8,
    "shop": "ニトリ",
    "price": 999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "door_pocket",
    "places": [
     "fridge"
@@ -11570,7 +11573,7 @@
    "w": 12.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 2480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -11601,7 +11604,7 @@
    "w": 15.0,
    "shop": "ニトリ",
    "price": 18990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -11632,7 +11635,7 @@
    "w": 15.0,
    "shop": "ニトリ",
    "price": 25990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -11663,7 +11666,7 @@
    "h": 154.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -11694,7 +11697,7 @@
    "h": 154.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -11725,7 +11728,7 @@
    "h": 154.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -11756,7 +11759,7 @@
    "w": 65.0,
    "shop": "ニトリ",
    "price": 3990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -11795,7 +11798,7 @@
    "w": 55.0,
    "shop": "ニトリ",
    "price": 7990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -11829,7 +11832,7 @@
    "w": 57.0,
    "shop": "ニトリ",
    "price": 9990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -11868,7 +11871,7 @@
    "w": 17.0,
    "shop": "ニトリ",
    "price": 1990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "magnet",
    "places": [
     "fridge-gap",
@@ -11900,7 +11903,7 @@
    "w": 95.0,
    "shop": "ニトリ",
    "price": 4990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -11920,6 +11923,33 @@
    "status": "自動抽出（未確認）"
   },
   {
+   "id": "nitori:10246741",
+   "name": "ランドリーラック カナスタ 2段 (ホワイト)",
+   "d": 34.0,
+   "h": 76.5,
+   "w": 48.0,
+   "shop": "ニトリ",
+   "price": 2490,
+   "checked_at": "2026-12-19",
+   "type": "laundry_rack",
+   "places": [
+    "pan-top",
+    "washer-top"
+   ],
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F8530631%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10246741%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
+   },
+   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F8530631%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10246741%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+   "source": "rakuten",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nitori/cabinet/85306/853063101.jpg?_ex=300x300",
+   "src": "商品説明から抽出",
+   "evidence": "材:ポリプロピレンサイズ(約):幅48×奥行34×高さ76.5cm",
+   "dim_kind": "外寸（表記から判断）",
+   "unit": "cm",
+   "confidence": "中",
+   "status": "自動抽出（未確認）"
+  },
+  {
    "id": "nitori:10307810#1",
    "name": "洗濯機ラック・洗濯カゴセット（全体） 幅65cm",
    "w": 65.0,
@@ -11927,7 +11957,7 @@
    "h": 186.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -11966,7 +11996,7 @@
    "h": 30.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -11987,33 +12017,6 @@
    "status": "自動抽出（未確認）"
   },
   {
-   "id": "nitori:10246741",
-   "name": "ランドリーラック カナスタ 2段 (ホワイト)",
-   "d": 34.0,
-   "h": 76.5,
-   "w": 48.0,
-   "shop": "ニトリ",
-   "price": 2490,
-   "checked_at": "2026-12-18",
-   "type": "laundry_rack",
-   "places": [
-    "pan-top",
-    "washer-top"
-   ],
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F8530631%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10246741%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
-   },
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F8530631%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10246741%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-   "source": "rakuten",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nitori/cabinet/85306/853063101.jpg?_ex=300x300",
-   "src": "商品説明から抽出",
-   "evidence": "材:ポリプロピレンサイズ(約):幅48×奥行34×高さ76.5cm",
-   "dim_kind": "外寸（表記から判断）",
-   "unit": "cm",
-   "confidence": "中",
-   "status": "自動抽出（未確認）"
-  },
-  {
    "id": "nitori:10268585",
    "name": "マグネット収納 ホースホルダー付ラック FLAT",
    "d": 12.0,
@@ -12021,7 +12024,7 @@
    "w": 28.0,
    "shop": "ニトリ",
    "price": 2990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "magnet",
    "places": [
     "fridge-gap",
@@ -12048,7 +12051,7 @@
    "w": 48.0,
    "shop": "ニトリ",
    "price": 2990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -12075,7 +12078,7 @@
    "h": 89.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -12107,7 +12110,7 @@
    "h": 6.7,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -12139,7 +12142,7 @@
    "h": 6.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -12171,7 +12174,7 @@
    "h": 60.3,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -12203,7 +12206,7 @@
    "h": 12.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -12242,7 +12245,7 @@
    "h": 12.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -12274,7 +12277,7 @@
    "h": 8.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -12322,7 +12325,7 @@
    "h": 15.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -12370,7 +12373,7 @@
    "h": 15.1,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -12411,7 +12414,7 @@
    "h": 20.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -12459,7 +12462,7 @@
    "w": 65.0,
    "shop": "ニトリ",
    "price": 12990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -12486,7 +12489,7 @@
    "w": 29.0,
    "shop": "ニトリ",
    "price": 12990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -12506,45 +12509,6 @@
    "status": "自動抽出（未確認）"
   },
   {
-   "id": "nitori:10327659",
-   "name": "伸縮ラック ニトリ衣類乾燥機用(NR01 ホワイト)",
-   "d": 46.0,
-   "h": 142.0,
-   "w": 59.5,
-   "shop": "ニトリ",
-   "price": 9990,
-   "checked_at": "2026-12-18",
-   "type": "clothes_case",
-   "places": [
-    "oshiire",
-    "closet",
-    "bed"
-   ],
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F2113400063914s%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10327659%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
-   },
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F2113400063914s%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10327659%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-   "source": "rakuten",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nitori/cabinet/3400063/211340006391401.jpg?_ex=300x300",
-   "src": "商品説明から抽出",
-   "evidence": "以上):約20分【サイズ(約)】幅59.5〜74×奥行46×高さ142cm",
-   "dim_kind": "外寸（表記から判断）",
-   "unit": "cm",
-   "confidence": "中",
-   "ranges": {
-    "w": [
-     59.5,
-     74.0
-    ]
-   },
-   "w_range": [
-    59.5,
-    74.0
-   ],
-   "note": "調整範囲 幅59.5〜74cm。縮めたときの寸法で判定しています。置き場所の寸法がこの範囲に入るか確認してください",
-   "status": "自動抽出（未確認）"
-  },
-  {
    "id": "nitori:10277748",
    "name": "ランドリーラック (2段)",
    "d": 45.0,
@@ -12552,7 +12516,7 @@
    "w": 33.5,
    "shop": "ニトリ",
    "price": 9990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -12579,7 +12543,7 @@
    "w": 30.0,
    "shop": "ニトリ",
    "price": 21990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -12610,7 +12574,7 @@
    "w": 20.0,
    "shop": "ニトリ",
    "price": 3990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -12641,7 +12605,7 @@
    "w": 40.0,
    "shop": "ニトリ",
    "price": 5990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -12672,6 +12636,33 @@
    "status": "自動抽出（未確認）"
   },
   {
+   "id": "nitori:10305322",
+   "name": "マグネット詰め替え用ランドリーボトル(ミスト クリア)",
+   "d": 7.2,
+   "h": 22.0,
+   "w": 7.0,
+   "shop": "ニトリ",
+   "price": 1490,
+   "checked_at": "2026-12-19",
+   "type": "magnet",
+   "places": [
+    "fridge-gap",
+    "wash-gap"
+   ],
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F8530766%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10305322%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
+   },
+   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F8530766%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10305322%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+   "source": "rakuten",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nitori/cabinet/85307/853076601.jpg?_ex=300x300",
+   "src": "商品説明から抽出",
+   "evidence": "モリ:約5mL)【サイズ(約)】幅7×奥行7.2×高さ22cm",
+   "dim_kind": "外寸（表記から判断）",
+   "unit": "cm",
+   "confidence": "中",
+   "status": "自動抽出（未確認）"
+  },
+  {
    "id": "irisplaza-r:10145378",
    "name": "ハンガーラック スタイルハンガー スリム ハード",
    "d": 43.0,
@@ -12679,7 +12670,7 @@
    "w": 93.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 8230,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "hanger_rack",
    "places": [],
    "links": {
@@ -12700,7 +12691,8 @@
     ]
    },
    "note": "調整範囲 高さ116〜172cm。縮めたときの寸法で判定しています。置き場所の寸法がこの範囲に入るか確認してください",
-   "status": "自動抽出（未確認）"
+   "status": "自動抽出（未確認）",
+   "set_available": true
   },
   {
    "id": "irisplaza-r:10148393",
@@ -12710,7 +12702,7 @@
    "w": 60.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 13690,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -12744,7 +12736,7 @@
    "w": 65.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 9980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -12782,7 +12774,7 @@
    "w": 80.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 2900,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "hanger_rack",
    "places": [],
    "links": {
@@ -12813,7 +12805,7 @@
    "w": 70.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 15800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -12851,7 +12843,7 @@
    "w": 60.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 6780,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -12885,7 +12877,7 @@
    "w": 66.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5970,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -12923,7 +12915,7 @@
    "h": 93.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 4820,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -12950,7 +12942,7 @@
    "h": 85.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -12978,7 +12970,7 @@
    "h": 85.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13006,7 +12998,7 @@
    "w": 65.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 3100,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13044,7 +13036,7 @@
    "w": 66.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 4030,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13082,7 +13074,7 @@
    "w": 70.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5920,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13109,7 +13101,7 @@
    "w": 31.9,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 10650,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13136,7 +13128,7 @@
    "w": 65.7,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 6550,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13178,7 +13170,7 @@
    "w": 45.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 10650,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13205,7 +13197,7 @@
    "w": 67.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 12980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13243,7 +13235,7 @@
    "w": 65.6,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5330,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13281,7 +13273,7 @@
    "w": 65.6,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 6580,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13319,7 +13311,7 @@
    "w": 40.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 11335,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13346,7 +13338,7 @@
    "h": 97.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13374,7 +13366,7 @@
    "h": 97.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13402,7 +13394,7 @@
    "w": 20.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 7673,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13429,7 +13421,7 @@
    "w": 50.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 12381,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13456,7 +13448,7 @@
    "w": 15.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 7136,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13483,7 +13475,7 @@
    "w": 72.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 12800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13521,7 +13513,7 @@
    "h": 30.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13549,7 +13541,7 @@
    "h": 207.0,
    "shop": "ニトリ",
    "price": 9586,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13583,7 +13575,7 @@
    "h": 72.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -13615,7 +13607,7 @@
    "h": 82.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -13654,7 +13646,7 @@
    "w": 20.0,
    "shop": "ニトリ",
    "price": 3990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -13685,7 +13677,7 @@
    "w": 15.7,
    "shop": "ニトリ",
    "price": 12000,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -13712,7 +13704,7 @@
    "w": 61.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 6501,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "steel_rack",
    "places": [
     "oshiire"
@@ -13738,7 +13730,7 @@
    "w": 67.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5260,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -13772,7 +13764,7 @@
    "w": 61.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 9636,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "steel_rack",
    "places": [
     "oshiire"
@@ -13798,7 +13790,7 @@
    "w": 76.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 8400,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "steel_rack",
    "places": [
     "oshiire"
@@ -13824,7 +13816,7 @@
    "h": 3.3,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -13863,7 +13855,7 @@
    "h": 3.3,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -13891,7 +13883,7 @@
    "w": 190.0,
    "shop": "ニトリ",
    "price": 2990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -13918,7 +13910,7 @@
    "w": 112.0,
    "shop": "ニトリ",
    "price": 1490,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -13945,7 +13937,7 @@
    "w": 57.5,
    "shop": "ニトリ",
    "price": 14990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -13979,7 +13971,7 @@
    "w": 96.5,
    "shop": "ニトリ",
    "price": 19990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14013,7 +14005,7 @@
    "h": 200.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14048,7 +14040,7 @@
    "h": 24.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14076,7 +14068,7 @@
    "h": 2.7,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14104,7 +14096,7 @@
    "h": 200.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14139,7 +14131,7 @@
    "h": 24.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14167,7 +14159,7 @@
    "h": 2.7,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14195,7 +14187,7 @@
    "h": 200.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14230,7 +14222,7 @@
    "h": 24.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14258,7 +14250,7 @@
    "h": 2.7,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14286,7 +14278,7 @@
    "w": 76.5,
    "shop": "ニトリ",
    "price": 17990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14320,7 +14312,7 @@
    "h": 170.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14355,7 +14347,7 @@
    "h": 170.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14390,7 +14382,7 @@
    "w": 92.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 11800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14432,7 +14424,7 @@
    "w": 42.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 4600,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14466,7 +14458,7 @@
    "w": 62.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 10800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14508,7 +14500,7 @@
    "w": 70.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 4600,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14535,7 +14527,7 @@
    "w": 75.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 4741,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14573,7 +14565,7 @@
    "w": 62.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 7990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14607,7 +14599,7 @@
    "w": 82.6,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 10978,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -14641,7 +14633,7 @@
    "w": 25.6,
    "shop": "ニトリ",
    "price": 3990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "toilet_rack",
    "places": [
     "toilet"
@@ -14667,7 +14659,7 @@
    "w": 18.0,
    "shop": "ニトリ",
    "price": 12990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "toilet_rack",
    "places": [
     "toilet"
@@ -14693,7 +14685,7 @@
    "w": 16.9,
    "shop": "ニトリ",
    "price": 3990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "toilet_rack",
    "places": [
     "toilet"
@@ -14719,7 +14711,7 @@
    "w": 18.0,
    "shop": "ニトリ",
    "price": 11990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "toilet_rack",
    "places": [
     "toilet"
@@ -14745,7 +14737,7 @@
    "h": 36.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "toilet_rack",
    "places": [
     "toilet"
@@ -14772,7 +14764,7 @@
    "h": 47.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "toilet_rack",
    "places": [
     "toilet"
@@ -14799,7 +14791,7 @@
    "w": 80.0,
    "shop": "ニトリ",
    "price": 19990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -14823,7 +14815,7 @@
    "w": 49.0,
    "shop": "ニトリ",
    "price": 3990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -14847,7 +14839,7 @@
    "w": 46.0,
    "shop": "ニトリ",
    "price": 1490,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -14878,7 +14870,7 @@
    "w": 87.0,
    "shop": "ニトリ",
    "price": 19990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -14903,7 +14895,7 @@
    "w": 45.0,
    "shop": "ニトリ",
    "price": 11490,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -14932,7 +14924,7 @@
    "w": 120.0,
    "shop": "ニトリ",
    "price": 44990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -14956,7 +14948,7 @@
    "w": 83.5,
    "shop": "ニトリ",
    "price": 31990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -14980,7 +14972,7 @@
    "h": 78.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -15005,7 +14997,7 @@
    "h": 78.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -15030,7 +15022,7 @@
    "h": 93.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -15055,7 +15047,7 @@
    "w": 60.0,
    "shop": "ニトリ",
    "price": 12490,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -15084,7 +15076,7 @@
    "h": 174.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -15112,7 +15104,7 @@
    "h": 174.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -15140,7 +15132,7 @@
    "w": 10.0,
    "shop": "ニトリ",
    "price": 499,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -15167,7 +15159,7 @@
    "w": 58.0,
    "shop": "ニトリ",
    "price": 12990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -15191,7 +15183,7 @@
    "w": 50.0,
    "shop": "ニトリ",
    "price": 999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -15218,7 +15210,7 @@
    "w": 55.0,
    "shop": "ニトリ",
    "price": 4990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -15245,7 +15237,7 @@
    "w": 41.0,
    "shop": "ニトリ",
    "price": 1990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -15283,7 +15275,7 @@
    "w": 23.0,
    "shop": "ニトリ",
    "price": 399,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -15300,48 +15292,24 @@
    "status": "自動抽出（未確認）"
   },
   {
-   "id": "nitori:10288423",
-   "name": "スタンダードシューズボックス (ロータイプ)",
-   "d": 37.0,
-   "h": 104.0,
-   "w": 99.0,
-   "shop": "ニトリ",
-   "price": 44990,
-   "checked_at": "2026-12-18",
-   "type": "furniture",
-   "places": [],
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F5692085%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10288423%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
-   },
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F5692085%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10288423%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-   "source": "rakuten",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nitori/cabinet/56920/569208501.jpg?_ex=300x300",
-   "src": "商品説明から抽出",
-   "evidence": "材:プリント繊維版サイズ(約):幅99×奥行37×高さ104cm",
-   "dim_kind": "外寸（表記から判断）",
-   "unit": "cm",
-   "confidence": "中",
-   "status": "自動抽出（未確認）"
-  },
-  {
-   "id": "nitori:10278642",
-   "name": "シューズボックスリアル (75)",
+   "id": "nitori:10303657",
+   "name": "シューズボックスリアル (100ロー)",
    "d": 35.0,
-   "h": 184.5,
-   "w": 75.2,
+   "h": 101.0,
+   "w": 100.0,
    "shop": "ニトリ",
-   "price": 47990,
-   "checked_at": "2026-12-18",
+   "price": 42990,
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F0610071-%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10278642%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F5692076-%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10303657%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
    },
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F0610071-%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10278642%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F5692076-%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10303657%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
    "source": "rakuten",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nitori/cabinet/06100/0610071-01-.jpg?_ex=300x300",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nitori/cabinet/56920/5692076-01.jpg?_ex=300x300",
    "src": "商品説明から抽出",
-   "evidence": "リント化粧紙繊維板サイズ(約):幅75.2×奥行35×高さ184.5cm",
+   "evidence": "リント化粧紙繊維板サイズ(約):幅100×奥行35×高さ101cm",
    "dim_kind": "外寸（表記から判断）",
    "unit": "cm",
    "confidence": "中",
@@ -15355,7 +15323,7 @@
    "w": 60.0,
    "shop": "ニトリ",
    "price": 7290,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -15382,7 +15350,7 @@
    "w": 28.2,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1400,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -15406,7 +15374,7 @@
    "w": 80.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 7280,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -15437,7 +15405,7 @@
    "w": 80.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 8481,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -15468,7 +15436,7 @@
    "w": 63.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 2580,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -15495,7 +15463,7 @@
    "w": 23.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1280,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -15519,7 +15487,7 @@
    "w": 80.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5280,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -15550,7 +15518,7 @@
    "w": 23.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 8380,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -15574,7 +15542,7 @@
    "w": 28.2,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 9980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -15598,7 +15566,7 @@
    "w": 9.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 3300,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "media",
    "places": [
     "colorbox",
@@ -15626,7 +15594,7 @@
    "h": 47.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -15666,7 +15634,7 @@
    "h": 47.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -15695,7 +15663,7 @@
    "h": 46.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -15734,7 +15702,7 @@
    "h": 46.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -15762,7 +15730,7 @@
    "w": 63.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1780,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -15789,7 +15757,7 @@
    "w": 30.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 1480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -15813,7 +15781,7 @@
    "w": 72.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 3980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -15837,7 +15805,7 @@
    "h": 22.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -15878,7 +15846,7 @@
    "h": 22.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -15919,7 +15887,7 @@
    "h": 18.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -15960,7 +15928,7 @@
    "h": 18.5,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -16001,7 +15969,7 @@
    "w": 36.0,
    "shop": "テンマフィッツワールド楽天市場店",
    "price": 2480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -16028,7 +15996,7 @@
    "h": 59.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -16060,7 +16028,7 @@
    "h": 100.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -16092,7 +16060,7 @@
    "w": 107.0,
    "shop": "ニトリ",
    "price": 16390,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -16118,7 +16086,7 @@
    "w": 35.0,
    "shop": "ニトリ",
    "price": 24990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -16144,7 +16112,7 @@
    "h": 76.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -16171,7 +16139,7 @@
    "h": 59.5,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -16198,7 +16166,7 @@
    "h": 126.0,
    "shop": "ニトリ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -16225,7 +16193,7 @@
    "w": 120.0,
    "shop": "ニトリ",
    "price": 19990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -16252,7 +16220,7 @@
    "w": 100.0,
    "shop": "ニトリ",
    "price": 54980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -16278,7 +16246,7 @@
    "w": 40.0,
    "shop": "ニトリ",
    "price": 22990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -16295,6 +16263,32 @@
    "status": "自動抽出（未確認）"
   },
   {
+   "id": "nitori:10319748",
+   "name": "タモ材を使用したデスクワゴン (LB)ナチュラル・ブラウン",
+   "d": 43.0,
+   "h": 56.0,
+   "w": 41.0,
+   "shop": "ニトリ",
+   "price": 17990,
+   "checked_at": "2026-12-19",
+   "type": "desk_wagon",
+   "places": [
+    "desk"
+   ],
+   "links": {
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F5651259s%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10319748%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
+   },
+   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F5651259s%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10319748%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
+   "source": "rakuten",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nitori/cabinet/56512/5651259s01.jpg?_ex=300x300",
+   "src": "商品説明から抽出",
+   "evidence": ":タモ/化粧繊維板サイズ(約):幅41×奥行43×高さ56cm",
+   "dim_kind": "外寸（表記から判断）",
+   "unit": "cm",
+   "confidence": "中",
+   "status": "自動抽出（未確認）"
+  },
+  {
    "id": "nitori:10250363",
    "name": "脇机 (GD-02 2段 OAK/WH)",
    "d": 70.0,
@@ -16302,7 +16296,7 @@
    "w": 40.0,
    "shop": "ニトリ",
    "price": 21890,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -16331,7 +16325,7 @@
    "w": 42.0,
    "shop": "ニトリ",
    "price": 20990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -16357,7 +16351,7 @@
    "w": 40.0,
    "shop": "ニトリ",
    "price": 17990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -16376,32 +16370,6 @@
    "status": "自動抽出（未確認）"
   },
   {
-   "id": "nitori:10319748",
-   "name": "タモ材を使用したデスクワゴン (LB)ナチュラル・ブラウン",
-   "d": 43.0,
-   "h": 56.0,
-   "w": 41.0,
-   "shop": "ニトリ",
-   "price": 17990,
-   "checked_at": "2026-12-18",
-   "type": "desk_wagon",
-   "places": [
-    "desk"
-   ],
-   "links": {
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F5651259s%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10319748%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a"
-   },
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00py47o.d4l21296.g00py47o.d4l22b90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitori%2F5651259s%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnitori%2Fi%2F10319748%2F&rafcid=wsc_i_is_f39725d4-39b5-46c2-8048-e2b2a03cda3a",
-   "source": "rakuten",
-   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nitori/cabinet/56512/5651259s01.jpg?_ex=300x300",
-   "src": "商品説明から抽出",
-   "evidence": ":タモ/化粧繊維板サイズ(約):幅41×奥行43×高さ56cm",
-   "dim_kind": "外寸（表記から判断）",
-   "unit": "cm",
-   "confidence": "中",
-   "status": "自動抽出（未確認）"
-  },
-  {
    "id": "irisplaza-r:10129502",
    "name": "デスクワゴン スリム キャスター デスクサイドワゴン",
    "d": 59.4,
@@ -16409,7 +16377,7 @@
    "w": 32.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 10511,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -16433,7 +16401,7 @@
    "h": 59.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -16465,7 +16433,7 @@
    "h": 90.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -16490,7 +16458,7 @@
    "w": 53.2,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 2950,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -16516,7 +16484,7 @@
    "h": 43.7,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 4880,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -16558,7 +16526,7 @@
    "w": 41.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 9480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -16600,7 +16568,7 @@
    "w": 41.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 4980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -16642,7 +16610,7 @@
    "w": 62.0,
    "shop": "ニトリ",
    "price": 12990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -16668,7 +16636,7 @@
    "w": 58.0,
    "shop": "ニトリ",
    "price": 11990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -16694,7 +16662,7 @@
    "w": 62.5,
    "shop": "ニトリ",
    "price": 12990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -16720,7 +16688,7 @@
    "w": 60.0,
    "shop": "ニトリ",
    "price": 17990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -16746,7 +16714,7 @@
    "w": 62.0,
    "shop": "ニトリ",
    "price": 12990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -16772,7 +16740,7 @@
    "w": 47.4,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 4580,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -16805,7 +16773,7 @@
    "w": 58.0,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 11183,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -16829,7 +16797,7 @@
    "w": 47.4,
    "shop": "アイリスオーヤマ公式 楽天市場店",
    "price": 5000,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -16862,7 +16830,7 @@
    "w": 42.0,
    "shop": "くらしのeショップ",
    "price": 3999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -16886,20 +16854,28 @@
   },
   {
    "id": "yahoo:air-r_miy-cb35",
-   "name": "キューブボックス カラーボックス 収納ボックス リビング",
+   "name": "全品ポイント10倍中! キューブボックス カラーボックス",
    "d": 29.5,
    "h": 34.5,
    "w": 34.5,
    "shop": "エア・リゾームインテリア",
    "price": 1486,
-   "checked_at": "2026-12-18",
-   "type": "inner_box",
+   "checked_at": "2026-12-19",
+   "type": "basket",
    "places": [
+    "sink",
+    "stove",
     "wall",
     "cupboard",
+    "appliance-top",
+    "fridge-top",
+    "washbasin",
+    "oshiire",
     "closet",
+    "shoebox",
     "colorbox",
     "tvboard",
+    "bookshelf",
     "steelrack",
     "counter"
    ],
@@ -16924,7 +16900,7 @@
    "h": 32.0,
    "shop": "WHATNOT",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -16957,7 +16933,7 @@
    "h": 6.0,
    "shop": "WHATNOT",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -16990,7 +16966,7 @@
    "w": 60.0,
    "shop": "快適インテリアYahoo!店",
    "price": 3000,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -17015,7 +16991,7 @@
    "w": 40.1,
    "shop": "サンワダイレクト",
    "price": 5480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -17040,7 +17016,7 @@
    "w": 10.8,
    "shop": "サンワダイレクト",
    "price": 2480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "media",
    "places": [
     "colorbox",
@@ -17069,7 +17045,7 @@
    "w": 76.0,
    "shop": "サンワダイレクト",
    "price": 4480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -17109,7 +17085,7 @@
    "w": 36.0,
    "shop": "くらしのeショップ",
    "price": 4499,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -17139,7 +17115,7 @@
    "w": 38.0,
    "shop": "サンワダイレクト",
    "price": 2480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -17169,7 +17145,7 @@
    "w": 55.0,
    "shop": "マックスシェアーヤフー店",
    "price": 6820,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -17200,7 +17176,7 @@
    "w": 38.0,
    "shop": "サンワダイレクト",
    "price": 2980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -17230,7 +17206,7 @@
    "w": 20.0,
    "shop": "ヤマソロ Yahoo!店",
    "price": 2420,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "hanger_rack",
    "places": [],
    "links": {
@@ -17262,7 +17238,7 @@
    "w": 20.0,
    "shop": "ヤマソロ Yahoo!店",
    "price": 2530,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "hanger_rack",
    "places": [],
    "links": {
@@ -17295,7 +17271,7 @@
    "w": 34.0,
    "shop": "くらしのeショップ",
    "price": 8400,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -17323,7 +17299,7 @@
    "w": 58.0,
    "shop": "Life Glad",
    "price": 890,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -17345,49 +17321,14 @@
    "status": "自動抽出（未確認）"
   },
   {
-   "id": "yahoo:air-r_nkk-tvrack-farinacea",
-   "name": "テレビ台 テレビボード ローボード 完成品 収納 伸縮",
-   "d": 41.5,
-   "h": 37.5,
-   "w": 110.0,
-   "shop": "エア・リゾームインテリア",
-   "price": 26970,
-   "checked_at": "2026-12-18",
-   "type": "furniture",
-   "places": [],
-   "links": {
-    "yahoo": "https://store.shopping.yahoo.co.jp/air-r/nkk-tvrack-farinacea.html"
-   },
-   "item_url": "https://store.shopping.yahoo.co.jp/air-r/nkk-tvrack-farinacea.html",
-   "source": "yahoo",
-   "img": "https://item-shopping.c.yimg.jp/i/g/air-r_nkk-tvrack-farinacea",
-   "src": "商品説明から抽出",
-   "evidence": "けまで4〜7日程  【サイズ】 幅110〜198x奥行41.5x高さ37.5cm",
-   "dim_kind": "外寸（表記から判断）",
-   "unit": "cm",
-   "confidence": "中",
-   "ranges": {
-    "w": [
-     110.0,
-     198.0
-    ]
-   },
-   "w_range": [
-    110.0,
-    198.0
-   ],
-   "note": "調整範囲 幅110〜198cm。縮めたときの寸法で判定しています。置き場所の寸法がこの範囲に入るか確認してください",
-   "status": "自動抽出（未確認）"
-  },
-  {
    "id": "yahoo:sofort_i224050",
    "name": "チェスト タンス 5段 白 完成品 幅56 奥行41.5",
    "d": 41.5,
    "h": 100.0,
    "w": 56.0,
    "shop": "家具インテリア館Yahoo!店",
-   "price": 10800,
-   "checked_at": "2026-12-18",
+   "price": 10480,
+   "checked_at": "2026-12-19",
    "type": "chest_multi",
    "places": [
     "wash-gap",
@@ -17418,7 +17359,7 @@
    "w": 54.0,
    "shop": "くらしのeショップ",
    "price": 13650,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -17446,7 +17387,7 @@
    "w": 73.0,
    "shop": "家具インテリア館Yahoo!店",
    "price": 17800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -17475,7 +17416,7 @@
    "w": 45.0,
    "shop": "ヤマソロ Yahoo!店",
    "price": 3960,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -17516,7 +17457,7 @@
    "w": 12.5,
    "shop": "ヤマソロ Yahoo!店",
    "price": 15950,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -17555,7 +17496,7 @@
    "w": 34.5,
    "shop": "アウトレット家具リバップ",
    "price": 2980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -17595,7 +17536,7 @@
    "w": 98.0,
    "shop": "モダンデコ",
    "price": 19999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -17625,7 +17566,7 @@
    "h": 63.5,
    "shop": "くらしのeショップ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -17658,7 +17599,7 @@
    "h": 27.0,
    "shop": "くらしのeショップ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -17691,7 +17632,7 @@
    "h": 93.0,
    "shop": "くらしのeショップ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -17724,7 +17665,7 @@
    "h": 27.0,
    "shop": "くらしのeショップ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -17757,7 +17698,7 @@
    "w": 45.5,
    "shop": "ラックとインテリア通販 an-non",
    "price": 3980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "steel_rack",
    "places": [
     "oshiire"
@@ -17784,7 +17725,7 @@
    "w": 59.5,
    "shop": "ラックとインテリア通販 an-non",
    "price": 5980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "hanger_rack",
    "places": [],
    "links": {
@@ -17809,7 +17750,7 @@
    "w": 47.0,
    "shop": "ラッシュモール",
    "price": 6000,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -17841,7 +17782,7 @@
    "h": 23.6,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -17874,7 +17815,7 @@
    "h": 24.0,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "inner_box",
    "places": [
     "wall",
@@ -17907,7 +17848,7 @@
    "w": 22.2,
    "shop": "ヤマソロ Yahoo!店",
    "price": 2420,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "door_pocket",
    "places": [
     "fridge"
@@ -17934,7 +17875,7 @@
    "w": 8.6,
    "shop": "ヤマソロ Yahoo!店",
    "price": 1760,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -17966,7 +17907,7 @@
    "w": 22.0,
    "shop": "リビングート ヤフー店",
    "price": 6270,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -17998,7 +17939,7 @@
    "w": 25.0,
    "shop": "ヤマソロ Yahoo!店",
    "price": 2200,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -18042,7 +17983,7 @@
    "h": 39.5,
    "shop": "アイリスプラザ Yahoo!店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -18088,7 +18029,7 @@
    "h": 8.0,
    "shop": "アイリスプラザ Yahoo!店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -18119,7 +18060,7 @@
    "w": 41.0,
    "shop": "リビングート ヤフー店",
    "price": 5500,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "magnet",
    "places": [
     "fridge-gap",
@@ -18147,7 +18088,7 @@
    "w": 20.5,
    "shop": "アシストワン",
    "price": 2970,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -18182,7 +18123,7 @@
    "w": 55.0,
    "shop": "くらしのeショップ",
    "price": 6999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -18214,7 +18155,7 @@
    "w": 40.0,
    "shop": "ヤマソロ Yahoo!店",
    "price": 3300,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -18244,7 +18185,7 @@
    "w": 75.0,
    "shop": "リビングート ヤフー店",
    "price": 2790,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -18274,7 +18215,7 @@
    "w": 35.8,
    "shop": "リビングート ヤフー店",
    "price": 3630,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -18310,7 +18251,7 @@
    "w": 60.0,
    "shop": "Relieve",
    "price": 2420,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -18341,7 +18282,7 @@
    "h": 82.5,
    "shop": "くらしのeショップ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "steel_rack",
    "places": [
     "oshiire"
@@ -18369,7 +18310,7 @@
    "h": 78.5,
    "shop": "くらしのeショップ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "steel_rack",
    "places": [
     "oshiire"
@@ -18397,7 +18338,7 @@
    "h": 70.0,
    "shop": "サンワダイレクト",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -18423,7 +18364,7 @@
    "h": 66.4,
    "shop": "サンワダイレクト",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -18449,7 +18390,7 @@
    "w": 45.5,
    "shop": "ラックとインテリア通販 an-non",
    "price": 3480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "steel_rack",
    "places": [
     "oshiire"
@@ -18470,13 +18411,13 @@
   },
   {
    "id": "yahoo:air-r_air-ar-kw06",
-   "name": "キッチンワゴン キャスター付き キッチン 収納",
+   "name": "全品ポイント10倍中! キッチンワゴン キャスター付き",
    "d": 37.0,
    "h": 70.0,
    "w": 45.2,
    "shop": "エア・リゾームインテリア",
    "price": 8990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "kitchen_wagon",
    "places": [
     "wash-gap",
@@ -18504,7 +18445,7 @@
    "h": 49.5,
    "shop": "くらしのeショップ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "steel_rack",
    "places": [
     "oshiire"
@@ -18532,7 +18473,7 @@
    "h": 46.0,
    "shop": "くらしのeショップ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "steel_rack",
    "places": [
     "oshiire"
@@ -18560,7 +18501,7 @@
    "w": 55.0,
    "shop": "サンワダイレクト",
    "price": 7980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -18585,7 +18526,7 @@
    "w": 20.0,
    "shop": "ラクチーナ Yahoo!店",
    "price": 5260,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "kitchen_wagon",
    "places": [
     "wash-gap",
@@ -18613,7 +18554,7 @@
    "w": 12.0,
    "shop": "リリータ生活倶楽部ヤフー店",
    "price": 2680,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -18645,7 +18586,7 @@
    "w": 12.0,
    "shop": "ベリベリモッコ",
    "price": 3400,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -18677,7 +18618,7 @@
    "w": 10.5,
    "shop": "リビングート ヤフー店",
    "price": 2900,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "kitchen_wagon",
    "places": [
     "wash-gap",
@@ -18704,7 +18645,7 @@
    "h": 82.0,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -18736,7 +18677,7 @@
    "h": 91.0,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -18775,7 +18716,7 @@
    "w": 14.0,
    "shop": "リビングート ヤフー店",
    "price": 8360,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -18811,7 +18752,7 @@
    "w": 20.0,
    "shop": "ラクチーナ Yahoo!店",
    "price": 3720,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "kitchen_wagon",
    "places": [
     "wash-gap",
@@ -18844,7 +18785,7 @@
    "w": 14.0,
    "shop": "リビングート ヤフー店",
    "price": 6380,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "small_case",
    "places": [
     "sink",
@@ -18880,7 +18821,7 @@
    "w": 55.0,
    "shop": "LOHACO by アスクル",
    "price": 5380,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -18915,7 +18856,7 @@
    "w": 35.0,
    "shop": "リブウェルYahoo!店",
    "price": 5980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -18948,7 +18889,7 @@
    "w": 40.0,
    "shop": "LOHACO by アスクル",
    "price": 5980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -18977,7 +18918,7 @@
    "w": 52.0,
    "shop": "リブウェルYahoo!店",
    "price": 7800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -19010,7 +18951,7 @@
    "w": 44.0,
    "shop": "LOHACO by アスクル",
    "price": 5380,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -19051,7 +18992,7 @@
    "w": 34.0,
    "shop": "くらしのeショップ",
    "price": 7350,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -19079,7 +19020,7 @@
    "w": 55.0,
    "shop": "LOHACO by アスクル",
    "price": 4580,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -19114,7 +19055,7 @@
    "w": 34.5,
    "shop": "LIRE ライル",
    "price": 3299,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -19143,7 +19084,7 @@
    "w": 60.0,
    "shop": "フリーライフ Yahoo!ショッピング店",
    "price": 3399,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -19178,7 +19119,7 @@
    "w": 34.0,
    "shop": "くらしのeショップ",
    "price": 6300,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -19206,7 +19147,7 @@
    "w": 18.5,
    "shop": "びーんず生活雑貨デポ",
    "price": 2420,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -19233,7 +19174,7 @@
    "w": 105.0,
    "shop": "Living雑貨 リスonlineshop",
    "price": 2380,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -19259,7 +19200,7 @@
    "w": 18.5,
    "shop": "びーんず生活雑貨デポ",
    "price": 2970,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -19286,7 +19227,7 @@
    "w": 85.5,
    "shop": "くらしのeショップ",
    "price": 9999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -19318,7 +19259,7 @@
    "w": 85.5,
    "shop": "くらしのeショップ",
    "price": 14999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -19350,7 +19291,7 @@
    "w": 85.5,
    "shop": "くらしのeショップ",
    "price": 13499,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -19382,7 +19323,7 @@
    "w": 37.0,
    "shop": "智恒ショッピング店",
    "price": 3290,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -19425,7 +19366,7 @@
    "w": 81.0,
    "shop": "Luminous メーカー公式店",
    "price": 10800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -19457,7 +19398,7 @@
    "w": 27.0,
    "shop": "TTWO",
    "price": 3222,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -19491,7 +19432,7 @@
    "w": 70.0,
    "shop": "空調作業服のtantobazarshop",
    "price": 1700,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "kitchen_wagon",
    "places": [
     "wash-gap",
@@ -19518,7 +19459,7 @@
    "w": 50.0,
    "shop": "リビングート ヤフー店",
    "price": 2690,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -19558,7 +19499,7 @@
    "w": 23.0,
    "shop": "リビングート ヤフー店",
    "price": 4240,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -19587,7 +19528,7 @@
    "w": 19.0,
    "shop": "リビングート ヤフー店",
    "price": 3930,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -19616,7 +19557,7 @@
    "w": 41.5,
    "shop": "pickupplazashop",
    "price": 1650,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -19656,7 +19597,7 @@
    "w": 29.6,
    "shop": "くらしのeショップ",
    "price": 3499,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -19686,7 +19627,7 @@
    "w": 70.0,
    "shop": "WEIMALL公式ストア Yahoo!店",
    "price": 1650,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -19715,7 +19656,7 @@
    "w": 50.0,
    "shop": "リビングート ヤフー店",
    "price": 4880,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -19755,7 +19696,7 @@
    "w": 50.0,
    "shop": "住マイル",
    "price": 1380,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "stove",
@@ -19797,7 +19738,7 @@
    "w": 50.0,
    "shop": "リビングート ヤフー店",
    "price": 3980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -19837,7 +19778,7 @@
    "w": 29.0,
    "shop": "快適インテリアYahoo!店",
    "price": 2980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -19878,7 +19819,7 @@
    "w": 98.0,
    "shop": "ゆにでのこづち Yahoo!店",
    "price": 12800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -19903,7 +19844,7 @@
    "w": 63.5,
    "shop": "ヴァストマート",
    "price": 4680,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "hanger_rack",
    "places": [],
    "links": {
@@ -19927,7 +19868,7 @@
    "w": 102.0,
    "shop": "クオリアル Yahoo!ショッピング店",
    "price": 25990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -19951,7 +19892,7 @@
    "w": 35.0,
    "shop": "くらしのeショップ",
    "price": 12999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -19986,7 +19927,7 @@
    "w": 24.0,
    "shop": "リビングート ヤフー店",
    "price": 988,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -20021,7 +19962,7 @@
    "w": 29.0,
    "shop": "リビングート ヤフー店",
    "price": 1970,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -20067,7 +20008,7 @@
    "h": 23.0,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -20109,7 +20050,7 @@
    "h": 23.0,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -20136,7 +20077,7 @@
    "img": "https://item-shopping.c.yimg.jp/i/g/livingut_309031",
    "src": "商品説明から抽出（サイズ違いを分割）",
    "variant": "幅33.5cm",
-   "evidence": "超PayPay祭サイズ/外寸:約幅33.5×奥行49×高さ23cm",
+   "evidence": "付き収納ボックスサイズ/外寸:約幅33.5×奥行49×高さ23cm",
    "dim_kind": "外寸",
    "unit": "cm",
    "confidence": "中",
@@ -20151,7 +20092,7 @@
    "w": 18.5,
    "shop": "リビングート ヤフー店",
    "price": 948,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -20186,7 +20127,7 @@
    "h": 22.0,
    "shop": "びーんず生活雑貨デポ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -20228,7 +20169,7 @@
    "h": 22.0,
    "shop": "びーんず生活雑貨デポ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -20270,7 +20211,7 @@
    "w": 24.0,
    "shop": "pratique by kkヤフー店",
    "price": 1690,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -20311,7 +20252,7 @@
    "w": 24.0,
    "shop": "pratique by kkヤフー店",
    "price": 670,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -20352,7 +20293,7 @@
    "w": 18.5,
    "shop": "pratique by kkヤフー店",
    "price": 620,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -20393,7 +20334,7 @@
    "w": 18.5,
    "shop": "pratique by kkヤフー店",
    "price": 620,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -20439,7 +20380,7 @@
    "h": 16.0,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -20480,7 +20421,7 @@
    "h": 15.5,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -20507,7 +20448,7 @@
    "img": "https://item-shopping.c.yimg.jp/i/g/livingut_309025",
    "src": "商品説明から抽出（サイズ違いを分割）",
    "variant": "幅24.5cm",
-   "evidence": "超PayPay祭サイズ/外寸:約幅24.5×奥行33.5×高さ15.5cm",
+   "evidence": "付き収納ボックスサイズ/外寸:約幅24.5×奥行33.5×高さ15.5cm",
    "dim_kind": "外寸",
    "unit": "cm",
    "confidence": "中",
@@ -20521,7 +20462,7 @@
    "w": 24.0,
    "shop": "住マイル",
    "price": 880,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -20567,7 +20508,7 @@
    "w": 19.1,
    "shop": "リビングート ヤフー店",
    "price": 538,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -20601,7 +20542,7 @@
    "w": 18.0,
    "shop": "KEYUCA Yahoo!ショッピング店",
    "price": 715,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -20637,7 +20578,7 @@
    "w": 22.5,
    "shop": "KEYUCA Yahoo!ショッピング店",
    "price": 759,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -20671,7 +20612,7 @@
    "w": 15.7,
    "shop": "リビングート ヤフー店",
    "price": 558,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -20702,7 +20643,7 @@
    "w": 14.5,
    "shop": "リビングート ヤフー店",
    "price": 1080,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -20735,7 +20676,7 @@
    "w": 22.5,
    "shop": "KEYUCA Yahoo!ショッピング店",
    "price": 715,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -20769,7 +20710,7 @@
    "w": 90.5,
    "shop": "くらしのeショップ",
    "price": 13999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "media",
    "places": [
     "colorbox",
@@ -20792,21 +20733,21 @@
   },
   {
    "id": "yahoo:air-r_air-kc48#1",
-   "name": "キッチンラック スリム キッチン 収納 棚 隙間収納（幅34.4cm）",
+   "name": "全品ポイント10倍中! キッチンラック スリム キッチン（幅34.4cm）",
    "w": 34.4,
    "d": 41.4,
    "h": 170.5,
    "shop": "エア・リゾームインテリア",
    "price": null,
-   "checked_at": "2026-12-18",
-   "type": "gap_rack",
+   "checked_at": "2026-12-19",
+   "type": "u_rack",
    "places": [
-    "fridge-gap",
-    "wash-gap",
-    "toilet",
-    "entrance-gap",
-    "desk",
-    "wall-gap"
+    "sink",
+    "stove",
+    "cupboard",
+    "appliance-top",
+    "fridge-top",
+    "washbasin"
    ],
    "links": {
     "yahoo": "https://store.shopping.yahoo.co.jp/air-r/air-kc48.html"
@@ -20825,21 +20766,21 @@
   },
   {
    "id": "yahoo:air-r_air-kc48#2",
-   "name": "キッチンラック スリム キッチン 収納 棚 隙間収納（バスケットサイズ）",
+   "name": "全品ポイント10倍中! キッチンラック スリム キッチン（バスケットサイズ）",
    "w": 29.6,
    "d": 40.5,
    "h": 24.0,
    "shop": "エア・リゾームインテリア",
    "price": null,
-   "checked_at": "2026-12-18",
-   "type": "gap_rack",
+   "checked_at": "2026-12-19",
+   "type": "u_rack",
    "places": [
-    "fridge-gap",
-    "wash-gap",
-    "toilet",
-    "entrance-gap",
-    "desk",
-    "wall-gap"
+    "sink",
+    "stove",
+    "cupboard",
+    "appliance-top",
+    "fridge-top",
+    "washbasin"
    ],
    "links": {
     "yahoo": "https://store.shopping.yahoo.co.jp/air-r/air-kc48.html"
@@ -20864,7 +20805,7 @@
    "w": 40.0,
    "shop": "くらしのeショップ",
    "price": 3699,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -20896,7 +20837,7 @@
    "h": 179.0,
    "shop": "収納 本棚&食器棚 ラック YMWORLD",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -20936,7 +20877,7 @@
    "h": 179.0,
    "shop": "収納 本棚&食器棚 ラック YMWORLD",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -20976,7 +20917,7 @@
    "w": 42.0,
    "shop": "快適インテリアYahoo!店",
    "price": 4600,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -21011,7 +20952,7 @@
    "w": 24.6,
    "shop": "本棚・食器棚・収納家具の家具衛門",
    "price": 16980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21043,7 +20984,7 @@
    "w": 20.0,
    "shop": "くらしのeショップ",
    "price": 4499,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -21084,7 +21025,7 @@
    "w": 30.0,
    "shop": "サンワダイレクト",
    "price": 5780,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -21109,7 +21050,7 @@
    "w": 63.0,
    "shop": "スチールラックのキタジマ",
    "price": 4280,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "steel_rack",
    "places": [
     "oshiire"
@@ -21136,7 +21077,7 @@
    "h": 85.0,
    "shop": "ベリベリモッコ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21169,7 +21110,7 @@
    "h": 11.4,
    "shop": "ベリベリモッコ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21202,7 +21143,7 @@
    "h": 18.2,
    "shop": "ベリベリモッコ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21235,7 +21176,7 @@
    "h": 32.0,
    "shop": "ベリベリモッコ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21268,7 +21209,7 @@
    "w": 29.0,
    "shop": "家具工場直販 家具ファクトリー",
    "price": 27800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -21293,7 +21234,7 @@
    "w": 67.5,
    "shop": "kawako online Yahoo!店",
    "price": 8680,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -21325,7 +21266,7 @@
    "w": 80.0,
    "shop": "リビングート ヤフー店",
    "price": 4080,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -21359,7 +21300,7 @@
    "w": 20.2,
    "shop": "JAJAN-ANNEX",
    "price": 37400,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21390,7 +21331,7 @@
    "h": 85.0,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -21423,7 +21364,7 @@
    "h": 11.4,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -21456,7 +21397,7 @@
    "h": 18.2,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -21489,7 +21430,7 @@
    "h": 32.0,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -21515,6 +21456,37 @@
    "set_available": true
   },
   {
+   "id": "yahoo:usagi-shop_toh-4962191013794",
+   "name": "すき間収納ラック 10cm 隙間収納 キャスター付き",
+   "d": 55.0,
+   "h": 88.5,
+   "w": 10.5,
+   "shop": "うさぎ屋 インテリア&DIY",
+   "price": 3880,
+   "checked_at": "2026-12-19",
+   "type": "gap_rack",
+   "places": [
+    "fridge-gap",
+    "wash-gap",
+    "toilet",
+    "entrance-gap",
+    "desk",
+    "wall-gap"
+   ],
+   "links": {
+    "yahoo": "https://store.shopping.yahoo.co.jp/usagi-shop/toh-4962191013794.html"
+   },
+   "item_url": "https://store.shopping.yahoo.co.jp/usagi-shop/toh-4962191013794.html",
+   "source": "yahoo",
+   "img": "https://item-shopping.c.yimg.jp/i/g/usagi-shop_toh-4962191013794",
+   "src": "商品説明から抽出",
+   "evidence": "ておくと便利です。   サイズ 幅10.5×奥行55×高さ88.5cm",
+   "dim_kind": "外寸（表記から判断）",
+   "unit": "cm",
+   "confidence": "中",
+   "status": "自動抽出（未確認）"
+  },
+  {
    "id": "yahoo:usagi-shop_toh-4962191013770",
    "name": "隙間収納ラック 10cm 隙間収納 棚 洗面所 キッチン",
    "d": 45.0,
@@ -21522,7 +21494,7 @@
    "w": 10.5,
    "shop": "うさぎ屋 インテリア&DIY",
    "price": 3580,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21553,7 +21525,7 @@
    "w": 15.0,
    "shop": "mottole Yahoo!店",
    "price": 5094,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21585,7 +21557,7 @@
    "w": 12.5,
    "shop": "ザッカーグplus いいもの見つけた",
    "price": 3230,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -21612,7 +21584,7 @@
    "w": 12.5,
    "shop": "住マイル",
    "price": 2200,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21644,7 +21616,7 @@
    "w": 15.6,
    "shop": "生活空間",
    "price": 15900,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21677,7 +21649,7 @@
    "w": 10.5,
    "shop": "うさぎ屋 インテリア&DIY",
    "price": 3380,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21708,7 +21680,7 @@
    "w": 12.5,
    "shop": "うさぎ屋 インテリア&DIY",
    "price": 3294,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21739,7 +21711,7 @@
    "w": 15.0,
    "shop": "マックスシェアーヤフー店",
    "price": 3740,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21770,7 +21742,7 @@
    "w": 12.5,
    "shop": "ザッカーグplus いいもの見つけた",
    "price": 3390,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "toilet_rack",
    "places": [
     "toilet"
@@ -21796,7 +21768,7 @@
    "w": 10.5,
    "shop": "ザッカーグplus いいもの見つけた",
    "price": 2590,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21827,7 +21799,7 @@
    "w": 10.5,
    "shop": "ザッカーグplus いいもの見つけた",
    "price": 3340,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21858,7 +21830,7 @@
    "w": 13.0,
    "shop": "リビングート ヤフー店",
    "price": 12650,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -21890,7 +21862,7 @@
    "w": 2.5,
    "shop": "リビングート ヤフー店",
    "price": 4510,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -21924,7 +21896,7 @@
    "h": 85.0,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -21956,7 +21928,7 @@
    "h": 11.4,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -21988,7 +21960,7 @@
    "h": 18.2,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -22020,7 +21992,7 @@
    "h": 32.0,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -22052,7 +22024,7 @@
    "w": 10.5,
    "shop": "住マイル",
    "price": 2750,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -22077,6 +22049,37 @@
    "status": "自動抽出（未確認）"
   },
   {
+   "id": "yahoo:usagi-shop_toh-4962191013787",
+   "name": "隙間ラック スリム ワイド 幅広 キッチン収納 ワゴン",
+   "d": 55.0,
+   "h": 76.2,
+   "w": 10.5,
+   "shop": "うさぎ屋 インテリア&DIY",
+   "price": 3380,
+   "checked_at": "2026-12-19",
+   "type": "gap_rack",
+   "places": [
+    "fridge-gap",
+    "wash-gap",
+    "toilet",
+    "entrance-gap",
+    "desk",
+    "wall-gap"
+   ],
+   "links": {
+    "yahoo": "https://store.shopping.yahoo.co.jp/usagi-shop/toh-4962191013787.html"
+   },
+   "item_url": "https://store.shopping.yahoo.co.jp/usagi-shop/toh-4962191013787.html",
+   "source": "yahoo",
+   "img": "https://item-shopping.c.yimg.jp/i/g/usagi-shop_toh-4962191013787",
+   "src": "商品説明から抽出",
+   "evidence": "ておくと便利です。   サイズ 幅10.5×奥行55×高さ76.2cm",
+   "dim_kind": "外寸（表記から判断）",
+   "unit": "cm",
+   "confidence": "中",
+   "status": "自動抽出（未確認）"
+  },
+  {
    "id": "yahoo:maxshare_ys-a20917",
    "name": "隙間収納 キッチン 25cm 扉付き 収納棚",
    "d": 30.0,
@@ -22084,7 +22087,7 @@
    "w": 25.0,
    "shop": "マックスシェアーヤフー店",
    "price": 4400,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -22108,37 +22111,6 @@
    "status": "自動抽出（未確認）"
   },
   {
-   "id": "yahoo:zakka-gu-plus_m5-mgkfu9437",
-   "name": "調味料ラック キッチン収納 隙間収納 ラック ワゴン",
-   "d": 55.0,
-   "h": 88.5,
-   "w": 10.5,
-   "shop": "ザッカーグplus いいもの見つけた",
-   "price": 3500,
-   "checked_at": "2026-12-18",
-   "type": "gap_rack",
-   "places": [
-    "fridge-gap",
-    "wash-gap",
-    "toilet",
-    "entrance-gap",
-    "desk",
-    "wall-gap"
-   ],
-   "links": {
-    "yahoo": "https://store.shopping.yahoo.co.jp/zakka-gu-plus/m5-mgkfu9437.html"
-   },
-   "item_url": "https://store.shopping.yahoo.co.jp/zakka-gu-plus/m5-mgkfu9437.html",
-   "source": "yahoo",
-   "img": "https://item-shopping.c.yimg.jp/i/g/zakka-gu-plus_m5-mgkfu9437",
-   "src": "商品説明から抽出",
-   "evidence": "ます。  【仕様】 ■サイズ:約幅10.5×奥行55×高さ88.5cm",
-   "dim_kind": "外寸（表記から判断）",
-   "unit": "cm",
-   "confidence": "中",
-   "status": "自動抽出（未確認）"
-  },
-  {
    "id": "yahoo:e-alamode_3605-c550",
    "name": "山崎実業 タワー テーブル横リモコンラック tower",
    "d": 10.0,
@@ -22146,7 +22118,7 @@
    "w": 30.0,
    "shop": "ヤマソロ Yahoo!店",
    "price": 2970,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -22185,7 +22157,7 @@
    "w": 40.0,
    "shop": "ライフスタイルショップfunfun",
    "price": 7680,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -22219,7 +22191,7 @@
    "h": 15.0,
    "shop": "ZEN Camps ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "soft",
    "places": [
     "wall",
@@ -22250,7 +22222,7 @@
    "h": 13.0,
    "shop": "ZEN Camps ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "soft",
    "places": [
     "wall",
@@ -22281,7 +22253,7 @@
    "w": 11.0,
    "shop": "ヤマソロ Yahoo!店",
    "price": 880,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "magnet",
    "places": [
     "fridge-gap",
@@ -22309,7 +22281,7 @@
    "h": 11.0,
    "shop": "八番屋",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -22336,7 +22308,7 @@
    "h": 11.0,
    "shop": "八番屋",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -22356,41 +22328,6 @@
    "status": "自動抽出（未確認）"
   },
   {
-   "id": "yahoo:e-kurashi_op-qn147",
-   "name": "ブレッドケース 引出し 幅43.7 奥行35",
-   "d": 35.0,
-   "h": 23.2,
-   "w": 43.7,
-   "shop": "くらしのeショップ",
-   "price": 12650,
-   "checked_at": "2026-12-18",
-   "type": "drawer_case",
-   "places": [
-    "sink",
-    "washbasin",
-    "oshiire",
-    "closet",
-    "colorbox",
-    "steelrack",
-    "bed",
-    "desk",
-    "counter"
-   ],
-   "links": {
-    "yahoo": "https://store.shopping.yahoo.co.jp/e-kurashi/op-qn147.html"
-   },
-   "item_url": "https://store.shopping.yahoo.co.jp/e-kurashi/op-qn147.html",
-   "source": "yahoo",
-   "jan": "4511515040093",
-   "img": "https://item-shopping.c.yimg.jp/i/g/e-kurashi_op-qn147",
-   "src": "商品説明から抽出",
-   "evidence": "ブレッドケース 引出し 幅43.7 奥行35 高さ23.2cm",
-   "dim_kind": "外寸（表記から判断）",
-   "unit": "cm",
-   "confidence": "中",
-   "status": "自動抽出（未確認）"
-  },
-  {
    "id": "yahoo:smile-hg_4903208075817-",
    "name": "ドライヤーホルダー Beautes「ボーテス」",
    "d": 12.0,
@@ -22398,7 +22335,7 @@
    "w": 10.0,
    "shop": "住マイル",
    "price": 1380,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -22439,7 +22376,7 @@
    "w": 15.0,
    "shop": "くらしのeショップ",
    "price": 2799,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -22471,7 +22408,7 @@
    "w": 45.0,
    "shop": "ラクチーナ Yahoo!店",
    "price": 3180,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "ext_rack",
    "places": [
     "sink",
@@ -22516,7 +22453,7 @@
    "w": 64.0,
    "shop": "LOWYA(ロウヤ)Yahoo!ショッピング店",
    "price": 39900,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -22547,7 +22484,7 @@
    "h": 39.0,
    "shop": "ココチのくらし雑貨店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -22589,7 +22526,7 @@
    "h": 41.0,
    "shop": "ココチのくらし雑貨店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -22631,7 +22568,7 @@
    "h": 33.0,
    "shop": "ココチのくらし雑貨店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -22673,7 +22610,7 @@
    "h": 34.0,
    "shop": "ココチのくらし雑貨店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -22715,7 +22652,7 @@
    "w": 15.0,
    "shop": "リビングート ヤフー店",
    "price": 2530,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -22743,7 +22680,7 @@
    "w": 25.0,
    "shop": "くらしのeショップ",
    "price": 4999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -22779,7 +22716,7 @@
    "h": 179.0,
    "shop": "おしゃれ 北欧 食器棚 albero",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -22819,7 +22756,7 @@
    "h": 179.0,
    "shop": "おしゃれ 北欧 食器棚 albero",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -22859,7 +22796,7 @@
    "h": 60.0,
    "shop": "雑貨ショップK・T",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "kitchen_wagon",
    "places": [
     "wash-gap",
@@ -22887,7 +22824,7 @@
    "h": 88.0,
    "shop": "雑貨ショップK・T",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "kitchen_wagon",
    "places": [
     "wash-gap",
@@ -22915,7 +22852,7 @@
    "w": 59.5,
    "shop": "ラックとインテリア通販 an-non",
    "price": 4480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "steel_rack",
    "places": [
     "oshiire"
@@ -22942,7 +22879,7 @@
    "w": 68.5,
    "shop": "くらしにふぃっとYahoo!店",
    "price": 10980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -22981,7 +22918,7 @@
    "w": 63.5,
    "shop": "くらしにふぃっとYahoo!店",
    "price": 6580,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "laundry_rack",
    "places": [
     "pan-top",
@@ -23019,7 +22956,7 @@
    "w": 84.0,
    "shop": "LOWYA(ロウヤ)Yahoo!ショッピング店",
    "price": 14990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "clothes_case",
    "places": [
     "oshiire",
@@ -23048,7 +22985,7 @@
    "w": 42.0,
    "shop": "空調作業服のtantobazarshop",
    "price": 4230,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -23088,7 +23025,7 @@
    "h": 87.0,
    "shop": "くらしにふぃっとYahoo!店",
    "price": 2980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "hanger_rack",
    "places": [],
    "links": {
@@ -23112,7 +23049,7 @@
    "w": 42.0,
    "shop": "空調作業服のtantobazarshop",
    "price": 3830,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "gap_rack",
    "places": [
     "fridge-gap",
@@ -23142,8 +23079,8 @@
    "h": 85.0,
    "w": 18.0,
    "shop": "リリータ生活倶楽部ヤフー店",
-   "price": 4980,
-   "checked_at": "2026-12-18",
+   "price": 4800,
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -23175,7 +23112,7 @@
    "w": 28.0,
    "shop": "ヤマソロ Yahoo!店",
    "price": 3960,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "magnet",
    "places": [
     "fridge-gap",
@@ -23203,7 +23140,7 @@
    "w": 41.0,
    "shop": "ヤマソロ Yahoo!店",
    "price": 3850,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "magnet",
    "places": [
     "fridge-gap",
@@ -23231,7 +23168,7 @@
    "h": 16.0,
    "shop": "智恒ショッピング店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23260,7 +23197,7 @@
    "h": 16.0,
    "shop": "智恒ショッピング店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23289,7 +23226,7 @@
    "h": 16.0,
    "shop": "智恒ショッピング店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23312,13 +23249,13 @@
   },
   {
    "id": "yahoo:air-r_air-wrack60",
-   "name": "突っ張り棚 ウォールシェルフ 突っ張りラック 壁面収納 幅61.5cm",
+   "name": "全品ポイント10倍中! 突っ張り棚 ウォールシェルフ 幅61.5cm",
    "d": 19.2,
    "h": 200.0,
    "w": 61.5,
    "shop": "エア・リゾームインテリア",
    "price": 9990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23353,7 +23290,7 @@
    "w": 60.0,
    "shop": "JAJAN-ANNEX",
    "price": 38500,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23380,7 +23317,7 @@
    "w": 48.5,
    "shop": "燕三条水切り直販店",
    "price": 13999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23414,7 +23351,7 @@
    "h": 185.0,
    "shop": "収納 本棚&食器棚 ラック YMWORLD",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23450,7 +23387,7 @@
    "h": 185.0,
    "shop": "収納 本棚&食器棚 ラック YMWORLD",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23486,7 +23423,7 @@
    "h": 185.0,
    "shop": "収納 本棚&食器棚 ラック YMWORLD",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23522,7 +23459,7 @@
    "h": 185.0,
    "shop": "収納 本棚&食器棚 ラック YMWORLD",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23552,13 +23489,13 @@
   },
   {
    "id": "yahoo:air-r_air-wrack80",
-   "name": "突っ張り棚 ウォールシェルフ 突っ張りラック 壁面収納 幅81.5cm",
+   "name": "全品ポイント10倍中! 突っ張り棚 ウォールシェルフ 幅81.5cm",
    "d": 19.2,
    "h": 200.0,
    "w": 81.5,
    "shop": "エア・リゾームインテリア",
    "price": 11990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23593,7 +23530,7 @@
    "w": 48.5,
    "shop": "燕三条水切り直販店",
    "price": 11999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23621,13 +23558,13 @@
   },
   {
    "id": "yahoo:air-r_air-wrack45",
-   "name": "突っ張り棚 ウォールシェルフ 突っ張りラック 壁面収納 幅46.5cm",
+   "name": "全品ポイント10倍中! 突っ張り棚 ウォールシェルフ 幅46.5cm",
    "d": 19.2,
    "h": 200.0,
    "w": 46.5,
    "shop": "エア・リゾームインテリア",
    "price": 8680,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23662,7 +23599,7 @@
    "h": 200.0,
    "shop": "エムール EMOOR 健康家具専門店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23690,7 +23627,7 @@
    "h": 200.0,
    "shop": "エムール EMOOR 健康家具専門店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23712,13 +23649,13 @@
   },
   {
    "id": "yahoo:air-r_air-tvrack01n",
-   "name": "テレビ台 テレビスタンド 壁掛け風 壁面 壁寄せ",
+   "name": "全品ポイント10倍中! テレビ台 テレビスタンド 壁掛け風",
    "d": 32.5,
    "h": 200.0,
    "w": 60.0,
    "shop": "エア・リゾームインテリア",
    "price": 12990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -23750,7 +23687,7 @@
    "w": 59.5,
    "shop": "くらしのeショップ",
    "price": 6299,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "media",
    "places": [
     "colorbox",
@@ -23784,7 +23721,7 @@
    "w": 14.0,
    "shop": "クオリアル Yahoo!ショッピング店",
    "price": 6990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "toilet_rack",
    "places": [
     "toilet"
@@ -23810,7 +23747,7 @@
    "w": 33.0,
    "shop": "びーんず生活雑貨デポ",
    "price": 4980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "toilet_rack",
    "places": [
     "toilet"
@@ -23837,7 +23774,7 @@
    "w": 74.5,
    "shop": "LOWYA(ロウヤ)Yahoo!ショッピング店",
    "price": 8990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "toilet_rack",
    "places": [
     "toilet"
@@ -23864,7 +23801,7 @@
    "w": 44.0,
    "shop": "LOWYA(ロウヤ)Yahoo!ショッピング店",
    "price": 6990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "toilet_rack",
    "places": [
     "toilet"
@@ -23891,7 +23828,7 @@
    "w": 16.0,
    "shop": "ヤマソロ Yahoo!店",
    "price": 7920,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "toilet_rack",
    "places": [
     "toilet"
@@ -23918,7 +23855,7 @@
    "h": 230.4,
    "shop": "インテリアショップファンボヌール",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -23962,7 +23899,7 @@
    "h": 168.7,
    "shop": "インテリアショップファンボヌール",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "tension_shelf",
    "places": [
     "washer-top",
@@ -24006,7 +23943,7 @@
    "w": 60.0,
    "shop": "ヤマソロ Yahoo!店",
    "price": 2200,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "basket",
    "places": [
     "sink",
@@ -24047,7 +23984,7 @@
    "w": 5.5,
    "shop": "アシストワン",
    "price": 1320,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "toilet_rack",
    "places": [
     "toilet"
@@ -24074,7 +24011,7 @@
    "w": 5.5,
    "shop": "ヤマソロ Yahoo!店",
    "price": 1320,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "toilet_rack",
    "places": [
     "toilet"
@@ -24101,7 +24038,7 @@
    "w": 33.0,
    "shop": "アシストワン",
    "price": 6930,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "toilet_rack",
    "places": [
     "toilet"
@@ -24128,7 +24065,7 @@
    "w": 63.0,
    "shop": "リコメン堂インテリア館",
    "price": 1999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -24156,7 +24093,7 @@
    "w": 74.5,
    "shop": "家具通販のグランデ",
    "price": 10590,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -24174,30 +24111,6 @@
    "status": "自動抽出（未確認）"
   },
   {
-   "id": "yahoo:akaneashop_ny406",
-   "name": "シューズボックス 6個セット シューズケース クリア",
-   "d": 24.5,
-   "h": 18.0,
-   "w": 33.0,
-   "shop": "アカネA SHOP",
-   "price": 2680,
-   "checked_at": "2026-12-18",
-   "type": "furniture",
-   "places": [],
-   "links": {
-    "yahoo": "https://store.shopping.yahoo.co.jp/akaneashop/ny406.html"
-   },
-   "item_url": "https://store.shopping.yahoo.co.jp/akaneashop/ny406.html",
-   "source": "yahoo",
-   "img": "https://item-shopping.c.yimg.jp/i/g/akaneashop_ny406",
-   "src": "商品説明から抽出（幅×奥行×高さの順と推定）",
-   "evidence": "す  【サイズ】:(約)33×24.5×18cm",
-   "dim_kind": "外寸（推定）",
-   "unit": "cm",
-   "confidence": "要確認",
-   "status": "自動抽出（未確認）"
-  },
-  {
    "id": "yahoo:ka-grande_slb-9060#1",
    "name": "シューズボックス 靴箱 幅60cm 奥行30cm 2個セット（幅60cm） 幅60cm・高さ93cm",
    "w": 60.0,
@@ -24205,7 +24118,7 @@
    "h": 93.0,
    "shop": "家具通販のグランデ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -24231,7 +24144,7 @@
    "h": 93.0,
    "shop": "家具通販のグランデ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -24257,7 +24170,7 @@
    "h": 186.0,
    "shop": "家具通販のグランデ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -24277,15 +24190,18 @@
   },
   {
    "id": "yahoo:air-r_air-ar-sr05",
-   "name": "シューズラック 玄関収納 シューズボックス 下駄箱 靴箱",
+   "name": "全品ポイント10倍中! シューズラック 玄関収納",
    "d": 31.5,
    "h": 90.0,
    "w": 80.5,
    "shop": "エア・リゾームインテリア",
    "price": 11490,
-   "checked_at": "2026-12-18",
-   "type": "furniture",
-   "places": [],
+   "checked_at": "2026-12-19",
+   "type": "shoe_rack",
+   "places": [
+    "shoebox",
+    "entrance-gap"
+   ],
    "links": {
     "yahoo": "https://store.shopping.yahoo.co.jp/air-r/air-ar-sr05.html"
    },
@@ -24308,7 +24224,7 @@
    "w": 75.0,
    "shop": "マーベラスファニチャー",
    "price": 45990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -24332,7 +24248,7 @@
    "w": 45.0,
    "shop": "リビングート ヤフー店",
    "price": 2780,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -24359,7 +24275,7 @@
    "w": 126.0,
    "shop": "壱番館STORE Yahoo!ショッピング店",
    "price": 7110,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -24384,7 +24300,7 @@
    "w": 23.0,
    "shop": "ヴァストマート",
    "price": 2580,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -24408,7 +24324,7 @@
    "w": 30.5,
    "shop": "くらしのeショップ",
    "price": 5999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -24429,6 +24345,45 @@
    "status": "自動抽出（未確認）"
   },
   {
+   "id": "yahoo:e-alamode_3605-2520",
+   "name": "山崎実業 タワー 浮かせる伸縮シューズラック tower",
+   "d": 20.5,
+   "h": 15.5,
+   "w": 45.5,
+   "shop": "ヤマソロ Yahoo!店",
+   "price": 3520,
+   "checked_at": "2026-12-19",
+   "type": "shoe_rack",
+   "places": [
+    "shoebox",
+    "entrance-gap"
+   ],
+   "links": {
+    "yahoo": "https://store.shopping.yahoo.co.jp/e-alamode/3605-2520.html"
+   },
+   "item_url": "https://store.shopping.yahoo.co.jp/e-alamode/3605-2520.html",
+   "source": "yahoo",
+   "jan": "4903208056311",
+   "img": "https://item-shopping.c.yimg.jp/i/g/e-alamode_3605-2520",
+   "src": "商品説明から抽出",
+   "evidence": "きます。  【本体サイズ】  約W45.5〜80×D20.5×H15.5cm",
+   "dim_kind": "外寸（表記から判断）",
+   "unit": "cm",
+   "confidence": "中",
+   "ranges": {
+    "w": [
+     45.5,
+     80.0
+    ]
+   },
+   "w_range": [
+    45.5,
+    80.0
+   ],
+   "note": "調整範囲 幅45.5〜80cm。縮めたときの寸法で判定しています。置き場所の寸法がこの範囲に入るか確認してください",
+   "status": "自動抽出（未確認）"
+  },
+  {
    "id": "yahoo:e-alamode_27-3010",
    "name": "山崎実業 タワー 傘立て スリム tower",
    "d": 15.0,
@@ -24436,7 +24391,7 @@
    "w": 25.0,
    "shop": "ヤマソロ Yahoo!店",
    "price": 5830,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -24464,7 +24419,7 @@
    "h": 70.5,
    "shop": "ヤマソロ Yahoo!店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -24490,7 +24445,7 @@
    "h": 71.5,
    "shop": "ヤマソロ Yahoo!店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -24516,7 +24471,7 @@
    "h": 70.5,
    "shop": "ヤマソロ Yahoo!店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -24542,7 +24497,7 @@
    "h": 13.5,
    "shop": "ロイヤル通販",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -24571,7 +24526,7 @@
    "h": 13.5,
    "shop": "ロイヤル通販",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -24600,7 +24555,7 @@
    "w": 24.5,
    "shop": "びーんず生活雑貨デポ",
    "price": 2750,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "magnet",
    "places": [
     "fridge-gap",
@@ -24629,7 +24584,7 @@
    "w": 40.0,
    "shop": "ヤマソロ Yahoo!店",
    "price": 8800,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -24657,7 +24612,7 @@
    "w": 70.0,
    "shop": "びーんず生活雑貨デポ",
    "price": 4980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -24686,7 +24641,7 @@
    "w": 26.5,
    "shop": "住マイル",
    "price": 4180,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -24713,7 +24668,7 @@
    "h": 17.5,
    "shop": "びーんず生活雑貨デポ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -24753,7 +24708,7 @@
    "h": 17.5,
    "shop": "びーんず生活雑貨デポ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -24782,7 +24737,7 @@
    "w": 21.5,
    "shop": "Relieve",
    "price": 2310,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -24806,7 +24761,7 @@
    "w": 10.0,
    "shop": "リビングート ヤフー店",
    "price": 1280,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -24833,7 +24788,7 @@
    "w": 21.5,
    "shop": "アシストワン",
    "price": 2090,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "magnet",
    "places": [
     "fridge-gap",
@@ -24861,7 +24816,7 @@
    "w": 10.0,
    "shop": "リビングート ヤフー店",
    "price": 2380,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "shoe_rack",
    "places": [
     "shoebox",
@@ -24888,7 +24843,7 @@
    "h": 64.0,
    "shop": "マスダショップ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -24913,7 +24868,7 @@
    "h": 84.0,
    "shop": "マスダショップ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -24938,7 +24893,7 @@
    "h": 102.5,
    "shop": "マスダショップ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -24963,7 +24918,7 @@
    "w": 40.0,
    "shop": "ベリベリモッコ",
    "price": 2630,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "kitchen_wagon",
    "places": [
     "wash-gap",
@@ -24996,7 +24951,7 @@
    "w": 39.0,
    "shop": "オフィス家具通販のオフィスコム",
    "price": 11990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -25023,7 +24978,7 @@
    "w": 38.5,
    "shop": "doris",
    "price": 6990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -25043,13 +24998,13 @@
   },
   {
    "id": "yahoo:iofficejp_wf034981",
-   "name": "サイドワゴン 3段 スチール製 デスクワゴン 完成品",
+   "name": "超PayPay祭 サイドワゴン 3段 スチール製",
    "d": 45.0,
    "h": 60.0,
    "w": 39.0,
    "shop": "ioffice Yahoo!店",
    "price": 10980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -25076,7 +25031,7 @@
    "w": 39.0,
    "shop": "LOOKIT オフィス家具 インテリア",
    "price": 11880,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -25103,7 +25058,7 @@
    "w": 36.0,
    "shop": "新生Myhome店",
    "price": 8880,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -25129,7 +25084,7 @@
    "h": 60.0,
    "shop": "サンワダイレクト",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -25157,7 +25112,7 @@
    "h": 60.0,
    "shop": "サンワダイレクト",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -25185,7 +25140,7 @@
    "w": 39.0,
    "shop": "新生Myhome店",
    "price": 10980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -25211,7 +25166,7 @@
    "h": 72.0,
    "shop": "Bestsign",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -25236,7 +25191,7 @@
    "h": 78.0,
    "shop": "Bestsign",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -25261,7 +25216,7 @@
    "w": 39.0,
    "shop": "タンスのゲン Design the Future",
    "price": 11499,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "desk_wagon",
    "places": [
     "desk"
@@ -25287,7 +25242,7 @@
    "w": 60.0,
    "shop": "doris",
    "price": 8990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -25318,7 +25273,7 @@
    "w": 60.0,
    "shop": "doris",
    "price": 7490,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "kitchen_wagon",
    "places": [
     "wash-gap",
@@ -25345,7 +25300,7 @@
    "w": 66.0,
    "shop": "くらしのeショップ",
    "price": 2750,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -25377,7 +25332,7 @@
    "w": 60.0,
    "shop": "doris",
    "price": 14990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -25401,7 +25356,7 @@
    "h": 92.0,
    "shop": "LOWYA(ロウヤ)Yahoo!ショッピング店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -25426,7 +25381,7 @@
    "h": 90.0,
    "shop": "LOWYA(ロウヤ)Yahoo!ショッピング店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -25451,7 +25406,7 @@
    "h": 95.0,
    "shop": "LOWYA(ロウヤ)Yahoo!ショッピング店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -25476,7 +25431,7 @@
    "w": 39.0,
    "shop": "TTWO",
    "price": 2952,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -25512,15 +25467,22 @@
   },
   {
    "id": "yahoo:air-r_air-kc47#1",
-   "name": "ごみ箱上ラック キッチンラック ゴミ箱 収納 レンジ台（80cm幅タイプ）",
+   "name": "全品ポイント10倍中! ごみ箱上ラック キッチンラック（80cm幅タイプ）",
    "w": 80.0,
    "d": 45.0,
    "h": 170.5,
    "shop": "エア・リゾームインテリア",
    "price": null,
-   "checked_at": "2026-12-18",
-   "type": "furniture",
-   "places": [],
+   "checked_at": "2026-12-19",
+   "type": "u_rack",
+   "places": [
+    "sink",
+    "stove",
+    "cupboard",
+    "appliance-top",
+    "fridge-top",
+    "washbasin"
+   ],
    "links": {
     "yahoo": "https://store.shopping.yahoo.co.jp/air-r/air-kc47.html"
    },
@@ -25538,15 +25500,22 @@
   },
   {
    "id": "yahoo:air-r_air-kc47#2",
-   "name": "ごみ箱上ラック キッチンラック ゴミ箱 収納 レンジ台（112cm幅タイプ）",
+   "name": "全品ポイント10倍中! ごみ箱上ラック キッチンラック（112cm幅タイプ）",
    "w": 112.7,
    "d": 45.0,
    "h": 170.2,
    "shop": "エア・リゾームインテリア",
    "price": null,
-   "checked_at": "2026-12-18",
-   "type": "furniture",
-   "places": [],
+   "checked_at": "2026-12-19",
+   "type": "u_rack",
+   "places": [
+    "sink",
+    "stove",
+    "cupboard",
+    "appliance-top",
+    "fridge-top",
+    "washbasin"
+   ],
    "links": {
     "yahoo": "https://store.shopping.yahoo.co.jp/air-r/air-kc47.html"
    },
@@ -25570,7 +25539,7 @@
    "w": 60.0,
    "shop": "タンスのゲン Design the Future",
    "price": 9999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -25594,7 +25563,7 @@
    "w": 80.0,
    "shop": "doris",
    "price": 9990,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -25618,7 +25587,7 @@
    "w": 6.0,
    "shop": "リビングート ヤフー店",
    "price": 1320,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "magnet",
    "places": [
     "fridge-gap",
@@ -25646,7 +25615,7 @@
    "w": 59.5,
    "shop": "ラクチーナ Yahoo!店",
    "price": 10480,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -25676,7 +25645,7 @@
    "w": 47.5,
    "shop": "TTWO",
    "price": 4482,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -25709,7 +25678,7 @@
    "w": 50.0,
    "shop": "TTWO",
    "price": 12582,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -25746,7 +25715,7 @@
    "h": 11.5,
    "shop": "JOYアイランド",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -25779,7 +25748,7 @@
    "h": 25.0,
    "shop": "JOYアイランド",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -25812,7 +25781,7 @@
    "w": 60.0,
    "shop": "TTWO",
    "price": 8352,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -25847,7 +25816,7 @@
    "w": 59.5,
    "shop": "くらしのeショップ",
    "price": 10999,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -25879,7 +25848,7 @@
    "h": 180.5,
    "shop": "収納 本棚&食器棚 ラック YMWORLD",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -25905,7 +25874,7 @@
    "h": 180.5,
    "shop": "収納 本棚&食器棚 ラック YMWORLD",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -25931,7 +25900,7 @@
    "h": 180.0,
    "shop": "エムール EMOOR 健康家具専門店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -25956,7 +25925,7 @@
    "h": 180.0,
    "shop": "エムール EMOOR 健康家具専門店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -25981,7 +25950,7 @@
    "h": 39.5,
    "shop": "doris",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -26008,7 +25977,7 @@
    "h": 48.0,
    "shop": "doris",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -26035,7 +26004,7 @@
    "w": 24.0,
    "shop": "リビングート ヤフー店",
    "price": 2200,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "magnet",
    "places": [
     "fridge-gap",
@@ -26063,7 +26032,7 @@
    "w": 40.0,
    "shop": "アカネA SHOP",
    "price": 2680,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -26105,7 +26074,7 @@
    "w": 60.0,
    "shop": "TTWO",
    "price": 8622,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -26131,7 +26100,7 @@
    "w": 40.0,
    "shop": "TTWO",
    "price": 5382,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "u_rack",
    "places": [
     "sink",
@@ -26173,7 +26142,7 @@
    "w": 18.5,
    "shop": "リビングート ヤフー店",
    "price": 2420,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -26200,7 +26169,7 @@
    "w": 20.5,
    "shop": "リビングート ヤフー店",
    "price": 628,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -26231,7 +26200,7 @@
    "w": 10.5,
    "shop": "リビングート ヤフー店",
    "price": 1380,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "lid_box",
    "places": [
     "wall",
@@ -26262,7 +26231,7 @@
    "w": 22.3,
    "shop": "リビングート ヤフー店",
    "price": 1080,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -26296,7 +26265,7 @@
    "w": 10.0,
    "shop": "リビングート ヤフー店",
    "price": 518,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -26327,7 +26296,7 @@
    "w": 10.5,
    "shop": "リビングート ヤフー店",
    "price": 448,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -26358,7 +26327,7 @@
    "w": 13.5,
    "shop": "リビングート ヤフー店",
    "price": 568,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "fridge_case",
    "places": [
     "fridge"
@@ -26389,7 +26358,7 @@
    "h": 16.5,
    "shop": "ベリベリモッコ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -26425,7 +26394,7 @@
    "h": 13.8,
    "shop": "ベリベリモッコ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -26461,7 +26430,7 @@
    "h": 16.5,
    "shop": "ベリベリモッコ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -26489,7 +26458,7 @@
    "h": 13.8,
    "shop": "ベリベリモッコ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -26517,7 +26486,7 @@
    "w": 66.0,
    "shop": "Earth Wing",
    "price": 2780,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -26543,7 +26512,7 @@
    "h": 17.0,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -26570,7 +26539,7 @@
    "h": 16.5,
    "shop": "リビングート ヤフー店",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -26597,7 +26566,7 @@
    "w": 36.0,
    "shop": "MEICHEPRO",
    "price": 6980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "furniture",
    "places": [],
    "links": {
@@ -26626,7 +26595,7 @@
    "h": 16.5,
    "shop": "ベリベリモッコ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -26654,7 +26623,7 @@
    "h": 13.8,
    "shop": "ベリベリモッコ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -26682,7 +26651,7 @@
    "w": 62.0,
    "shop": "ヒットショップ",
    "price": 4980,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "under_bed",
    "places": [
     "bed"
@@ -26708,7 +26677,7 @@
    "h": 16.5,
    "shop": "ベリベリモッコ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
@@ -26744,7 +26713,7 @@
    "h": 13.8,
    "shop": "ベリベリモッコ",
    "price": null,
-   "checked_at": "2026-12-18",
+   "checked_at": "2026-12-19",
    "type": "drawer_case",
    "places": [
     "sink",
